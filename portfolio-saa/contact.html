@@ -1,363 +1,632 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="fr">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Contact | Seydina Aliou Amar — Portfolio</title>
-  <meta name="description" content="Contactez Seydina Aliou Amar pour une opportunité de stage ou une collaboration.">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Contact | Aliou Amar — Portfolio</title>
+    <meta
+      name="description"
+      content="Contactez Seydina Aliou Amar pour une opportunité de stage ou une collaboration."
+    />
 
-  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
-  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
-  <link href="https://fonts.googleapis.com/css2?family=Space+Mono:ital,wght@0,400;0,700;1,400&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="css/style.css">
-</head>
-<body>
-
-  <!-- ===== NAVBAR ===== -->
-  <nav class="navbar navbar-expand-lg fixed-top">
-    <div class="container">
-      <a class="navbar-brand" href="index.html">SAA<span>.</span></a>
-      <div class="d-flex align-items-center gap-2 order-lg-last">
-        <button class="theme-toggle" id="theme-toggle" aria-label="Changer le thème">
-          <i class="bi bi-sun-fill"></i>
-        </button>
-        <button class="navbar-toggler ms-2" type="button"
-          data-bs-toggle="collapse" data-bs-target="#navMenu"
-          aria-controls="navMenu" aria-expanded="false" aria-label="Menu">
-          <span class="navbar-toggler-icon"></span>
-        </button>
-      </div>
-      <div class="collapse navbar-collapse" id="navMenu">
-        <ul class="navbar-nav ms-auto align-items-lg-center">
-          <li class="nav-item"><a class="nav-link" href="index.html">Accueil</a></li>
-          <li class="nav-item"><a class="nav-link" href="about.html">À propos</a></li>
-          <li class="nav-item"><a class="nav-link" href="projects.html">Projets</a></li>
-          <li class="nav-item"><a class="nav-link active" href="contact.html">Contact</a></li>
-          <li class="nav-item"><a class="nav-link cv-nav-link" href="cv.pdf" download><i class="bi bi-file-earmark-pdf me-1"></i>Télécharger mon CV</a></li>
-        </ul>
-      </div>
-    </div>
-  </nav>
-
-  <!-- ===== PAGE HEADER ===== -->
-  <section style="padding: 8rem 0 4rem; background: var(--surface);">
-    <div class="container">
-      <div class="fade-in-up">
-        <p class="hero-greeting">Travaillons ensemble</p>
-        <h1 class="hero-name" style="font-size:clamp(2rem, 5vw, 3.5rem);">Me <span class="accent-text">contacter</span></h1>
-        <p class="dim-text">Diplômé en Licence ASR, je suis ouvert aux opportunités professionnelles, projets techniques et collaborations.</p>
-      </div>
-    </div>
-  </section>
-
-  <main>
-    <section class="section-padding">
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Space+Mono:ital,wght@0,400;0,700;1,400&family=Nunito:wght@400;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <!-- ===== NAVBAR ===== -->
+    <nav class="navbar navbar-expand-lg fixed-top">
       <div class="container">
-        <div class="row g-5">
+        <a class="navbar-brand" href="index.html">SAA<span>.</span></a>
+        <div class="d-flex align-items-center gap-2 order-lg-last">
+          <button
+            class="theme-toggle"
+            id="theme-toggle"
+            aria-label="Changer le thème"
+          >
+            <i class="bi bi-sun-fill"></i>
+          </button>
+          <button
+            class="navbar-toggler ms-2"
+            type="button"
+            data-bs-toggle="collapse"
+            data-bs-target="#navMenu"
+            aria-controls="navMenu"
+            aria-expanded="false"
+            aria-label="Menu"
+          >
+            <span class="navbar-toggler-icon"></span>
+          </button>
+        </div>
+        <div class="collapse navbar-collapse" id="navMenu">
+          <ul class="navbar-nav ms-auto align-items-lg-center">
+            <li class="nav-item">
+              <a class="nav-link" href="index.html">Accueil</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="about.html">À propos</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="projects.html">Projets</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link active" href="contact.html">Contact</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link cv-nav-link" href="cv.pdf" download
+                ><i class="bi bi-file-earmark-pdf me-1"></i>Télécharger mon
+                CV</a
+              >
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
 
-          <!-- ===== FORMULAIRE ===== -->
-          <div class="col-lg-7 fade-in-up">
-            <div class="contact-form-wrapper">
+    <!-- ===== PAGE HEADER ===== -->
+    <section style="padding: 8rem 0 4rem; background: var(--surface)">
+      <div class="container">
+        <div class="fade-in-up">
+          <p class="hero-greeting">Travaillons ensemble</p>
+          <h1 class="hero-name" style="font-size: clamp(2rem, 5vw, 3.5rem)">
+            Me <span class="accent-text">contacter</span>
+          </h1>
+          <p class="dim-text">
+            Diplômé en Licence ASR, je suis ouvert aux opportunités
+            professionnelles, projets techniques et collaborations.
+          </p>
+        </div>
+      </div>
+    </section>
 
-              <h2 class="section-title" style="font-size:1.4rem;">Envoyer un message</h2>
+    <main>
+      <section class="section-padding">
+        <div class="container">
+          <div class="row g-5">
+            <!-- ===== FORMULAIRE ===== -->
+            <div class="col-lg-7 fade-in-up">
+              <div class="contact-form-wrapper">
+                <h2 class="section-title" style="font-size: 1.4rem">
+                  Envoyer un message
+                </h2>
 
-              <!-- Alerte succès (masquée par défaut) -->
-              <div id="success-alert" class="alert" role="alert"
-                style="display:none; background:rgba(100,255,218,0.1); border:1px solid var(--accent); color:var(--accent); border-radius:8px; padding:1rem 1.5rem;">
-                <i class="bi bi-check-circle-fill me-2"></i>
-                <strong>Message envoyé avec succès !</strong> Je vous répondrai dans les plus brefs délais.
+                <!-- Alerte succès (masquée par défaut) -->
+                <div
+                  id="success-alert"
+                  class="alert"
+                  role="alert"
+                  style="
+                    display: none;
+                    background: rgba(100, 255, 218, 0.1);
+                    border: 1px solid var(--accent);
+                    color: var(--accent);
+                    border-radius: 8px;
+                    padding: 1rem 1.5rem;
+                  "
+                >
+                  <i class="bi bi-check-circle-fill me-2"></i>
+                  <strong>Message envoyé avec succès !</strong> Je vous
+                  répondrai dans les plus brefs délais.
+                </div>
+
+                <form id="contact-form" novalidate>
+                  <!-- Nom & Prénom -->
+                  <div class="row g-3 mb-3">
+                    <div class="col-sm-6">
+                      <label for="nom" class="form-label">Nom complet *</label>
+                      <input
+                        type="text"
+                        class="form-control"
+                        id="nom"
+                        placeholder="Votre nom complet"
+                        autocomplete="name"
+                      />
+                      <div class="form-feedback" id="nom-feedback"></div>
+                    </div>
+                    <div class="col-sm-6">
+                      <label for="organisation" class="form-label"
+                        >Organisation</label
+                      >
+                      <input
+                        type="text"
+                        class="form-control"
+                        id="organisation"
+                        placeholder="Entreprise / Université"
+                        autocomplete="organization"
+                      />
+                      <div class="form-feedback"></div>
+                    </div>
+                  </div>
+
+                  <!-- Email -->
+                  <div class="mb-3">
+                    <label for="email" class="form-label"
+                      >Adresse email *</label
+                    >
+                    <input
+                      type="email"
+                      class="form-control"
+                      id="email"
+                      placeholder="votre.email@exemple.com"
+                      autocomplete="email"
+                    />
+                    <div class="form-feedback" id="email-feedback"></div>
+                  </div>
+
+                  <!-- Sujet -->
+                  <div class="mb-3">
+                    <label for="sujet" class="form-label">Sujet *</label>
+                    <select class="form-select" id="sujet">
+                      <option value="">— Choisir un sujet —</option>
+                      <option value="stage">Proposition de stage</option>
+                      <option value="alternance">
+                        Opportunité d'alternance
+                      </option>
+                      <option value="collaboration">
+                        Collaboration / Projet
+                      </option>
+                      <option value="information">Demande d'information</option>
+                      <option value="autre">Autre</option>
+                    </select>
+                    <div class="form-feedback" id="sujet-feedback"></div>
+                  </div>
+
+                  <!-- Message -->
+                  <div class="mb-4">
+                    <label for="message" class="form-label">Message *</label>
+                    <textarea
+                      class="form-control"
+                      id="message"
+                      rows="5"
+                      placeholder="Décrivez votre projet, votre proposition ou votre question..."
+                    ></textarea>
+                    <div class="form-feedback" id="message-feedback"></div>
+                  </div>
+
+                  <!-- RGPD checkbox -->
+                  <div class="mb-4">
+                    <div class="form-check">
+                      <input
+                        class="form-check-input"
+                        type="checkbox"
+                        id="rgpd"
+                        style="
+                          border-color: rgba(100, 255, 218, 0.3);
+                          background: transparent;
+                          cursor: pointer;
+                        "
+                      />
+                      <label
+                        class="form-check-label dim-text"
+                        for="rgpd"
+                        style="
+                          font-family: var(--font-body);
+                          font-size: 0.85rem;
+                          cursor: pointer;
+                        "
+                      >
+                        J'accepte que mes données soient utilisées pour traiter
+                        ma demande. *
+                      </label>
+                    </div>
+                    <div class="form-feedback" id="rgpd-feedback"></div>
+                  </div>
+
+                  <button type="submit" class="btn-submit">
+                    <i class="bi bi-send me-2"></i>Envoyer le message
+                  </button>
+                </form>
               </div>
+            </div>
 
-              <form id="contact-form" novalidate>
+            <!-- ===== INFOS CONTACT ===== -->
+            <div class="col-lg-5 fade-in-up">
+              <div class="contact-info-card">
+                <h3
+                  style="
+                    font-family: var(--font-title);
+                    font-size: 1.2rem;
+                    color: var(--accent);
+                    margin-bottom: 2rem;
+                  "
+                >
+                  Informations de contact
+                </h3>
 
-                <!-- Nom & Prénom -->
-                <div class="row g-3 mb-3">
-                  <div class="col-sm-6">
-                    <label for="nom" class="form-label">Nom complet *</label>
-                    <input type="text" class="form-control" id="nom"
-                      placeholder="Votre nom complet" autocomplete="name">
-                    <div class="form-feedback" id="nom-feedback"></div>
+                <div class="contact-item">
+                  <div class="contact-icon">
+                    <i class="bi bi-envelope-fill"></i>
                   </div>
-                  <div class="col-sm-6">
-                    <label for="organisation" class="form-label">Organisation</label>
-                    <input type="text" class="form-control" id="organisation"
-                      placeholder="Entreprise / Université" autocomplete="organization">
-                    <div class="form-feedback"></div>
+                  <div class="contact-details">
+                    <h6>Email</h6>
+                    <p>
+                      <a
+                        href="mailto:ahmadoubambaamar04@gmail.com"
+                        style="color: var(--text-dim); text-decoration: none"
+                        >ahmadoubambaamar04@gmail.com</a
+                      >
+                    </p>
                   </div>
                 </div>
 
-                <!-- Email -->
-                <div class="mb-3">
-                  <label for="email" class="form-label">Adresse email *</label>
-                  <input type="email" class="form-control" id="email"
-                    placeholder="votre.email@exemple.com" autocomplete="email">
-                  <div class="form-feedback" id="email-feedback"></div>
-                </div>
-
-                <!-- Sujet -->
-                <div class="mb-3">
-                  <label for="sujet" class="form-label">Sujet *</label>
-                  <select class="form-select" id="sujet">
-                    <option value="">— Choisir un sujet —</option>
-                    <option value="stage">Proposition de stage</option>
-                    <option value="alternance">Opportunité d'alternance</option>
-                    <option value="collaboration">Collaboration / Projet</option>
-                    <option value="information">Demande d'information</option>
-                    <option value="autre">Autre</option>
-                  </select>
-                  <div class="form-feedback" id="sujet-feedback"></div>
-                </div>
-
-                <!-- Message -->
-                <div class="mb-4">
-                  <label for="message" class="form-label">Message *</label>
-                  <textarea class="form-control" id="message" rows="5"
-                    placeholder="Décrivez votre projet, votre proposition ou votre question..."></textarea>
-                  <div class="form-feedback" id="message-feedback"></div>
-                </div>
-
-                <!-- RGPD checkbox -->
-                <div class="mb-4">
-                  <div class="form-check">
-                    <input class="form-check-input" type="checkbox" id="rgpd"
-                      style="border-color: rgba(100,255,218,0.3); background:transparent; cursor:pointer;">
-                    <label class="form-check-label dim-text" for="rgpd" style="font-family:var(--font-body); font-size:0.85rem; cursor:pointer;">
-                      J'accepte que mes données soient utilisées pour traiter ma demande. *
-                    </label>
+                <div class="contact-item">
+                  <div class="contact-icon">
+                    <i class="bi bi-telephone-fill"></i>
                   </div>
-                  <div class="form-feedback" id="rgpd-feedback"></div>
+                  <div class="contact-details">
+                    <h6>Téléphone</h6>
+                    <p>
+                      <a
+                        href="tel:+221774006848"
+                        style="color: var(--text-dim); text-decoration: none"
+                        >+221 77 400 68 48</a
+                      >
+                    </p>
+                  </div>
                 </div>
 
-                <button type="submit" class="btn-submit">
-                  <i class="bi bi-send me-2"></i>Envoyer le message
-                </button>
+                <div class="contact-item">
+                  <div class="contact-icon">
+                    <i class="bi bi-geo-alt-fill"></i>
+                  </div>
+                  <div class="contact-details">
+                    <h6>Localisation</h6>
+                    <p>Touba, Diourbel, Sénégal</p>
+                  </div>
+                </div>
 
-              </form>
+                <div class="contact-item">
+                  <div class="contact-icon"><i class="bi bi-building"></i></div>
+                  <div class="contact-details">
+                    <h6>Université</h6>
+                    <p>UCAK — Université Cheikh Ahmadou Khadim</p>
+                  </div>
+                </div>
+
+                <div class="contact-item">
+                  <div class="contact-icon">
+                    <i class="bi bi-clock-fill"></i>
+                  </div>
+                  <div class="contact-details">
+                    <h6>Disponibilité</h6>
+                    <p>Tous les jours</p>
+                  </div>
+                </div>
+
+                <!-- Séparateur -->
+                <hr
+                  style="border-color: rgba(100, 255, 218, 0.1); margin: 2rem 0"
+                />
+
+                <!-- Réseaux sociaux -->
+                <h4
+                  style="
+                    font-family: var(--font-title);
+                    font-size: 0.9rem;
+                    color: var(--text-dim);
+                    letter-spacing: 2px;
+                    margin-bottom: 1rem;
+                  "
+                >
+                  RETROUVEZ-MOI SUR
+                </h4>
+                <div class="social-links">
+                  <a
+                    href="https://github.com/"
+                    target="_blank"
+                    rel="noopener"
+                    aria-label="GitHub"
+                  >
+                    <i class="bi bi-github"></i>
+                  </a>
+                  <a
+                    href="https://www.linkedin.com/in/aliou-amar-076577322?utm_source=share_via&utm_content=profile&utm_medium=member_android"
+                    target="_blank"
+                    rel="noopener"
+                    aria-label="LinkedIn"
+                  >
+                    <i class="bi bi-linkedin"></i>
+                  </a>
+                  <a href="mailto:seydina.amar@ucak.sn" aria-label="Email">
+                    <i class="bi bi-envelope-fill"></i>
+                  </a>
+                  <a
+                    href="https://twitter.com/"
+                    target="_blank"
+                    rel="noopener"
+                    aria-label="Twitter/X"
+                  >
+                    <i class="bi bi-twitter-x"></i>
+                  </a>
+                </div>
+
+                <!-- Alerte disponibilité -->
+                <div
+                  class="alert mt-4"
+                  role="alert"
+                  style="
+                    background: rgba(100, 255, 218, 0.06);
+                    border: 1px solid rgba(100, 255, 218, 0.2);
+                    color: var(--text-dim);
+                    border-radius: 8px;
+                    padding: 0.8rem 1rem;
+                    font-size: 0.875rem;
+                  "
+                >
+                  <i
+                    class="bi bi-info-circle me-2"
+                    style="color: var(--accent)"
+                  ></i>
+                  Je réponds aux messages whatsapp
+                  <strong style="color: var(--accent)"></strong> .
+                </div>
+              </div>
             </div>
           </div>
+        </div>
+      </section>
 
-          <!-- ===== INFOS CONTACT ===== -->
-          <div class="col-lg-5 fade-in-up">
-            <div class="contact-info-card">
+      <!-- ===== CARTE IMAGE ===== -->
+      <section class="section-padding section-alt">
+        <div class="container fade-in-up">
+          <h2 class="section-title">Ma localisation</h2>
+          <!-- Carte stylisée (image statique) -->
+          <div
+            style="
+              background: var(--card-bg);
+              border: 1px solid rgba(100, 255, 218, 0.15);
+              border-radius: var(--radius);
+              overflow: hidden;
+              height: 280px;
+              display: flex;
+              align-items: center;
+              justify-content: center;
+              position: relative;
+            "
+          >
+            <!-- Grille décorative façon carte -->
+            <div
+              style="
+                position: absolute;
+                inset: 0;
+                background-image:
+                  linear-gradient(
+                    rgba(100, 255, 218, 0.05) 1px,
+                    transparent 1px
+                  ),
+                  linear-gradient(
+                    90deg,
+                    rgba(100, 255, 218, 0.05) 1px,
+                    transparent 1px
+                  );
+                background-size: 40px 40px;
+              "
+            ></div>
 
-              <h3 style="font-family:var(--font-title); font-size:1.2rem; color:var(--accent); margin-bottom:2rem;">
-                Informations de contact
-              </h3>
-
-              <div class="contact-item">
-                <div class="contact-icon"><i class="bi bi-envelope-fill"></i></div>
-                <div class="contact-details">
-                  <h6>Email</h6>
-                  <p><a href="mailto:ahmadoubambaamar04@gmail.com" style="color:var(--text-dim); text-decoration:none;">ahmadoubambaamar04@gmail.com</a></p>
-                </div>
+            <div style="text-align: center; z-index: 1">
+              <div
+                style="
+                  width: 60px;
+                  height: 60px;
+                  background: rgba(100, 255, 218, 0.1);
+                  border: 2px solid var(--accent);
+                  border-radius: 50%;
+                  display: flex;
+                  align-items: center;
+                  justify-content: center;
+                  margin: 0 auto 1rem;
+                  animation: float 3s ease-in-out infinite;
+                "
+              >
+                <i
+                  class="bi bi-geo-alt-fill"
+                  style="font-size: 1.8rem; color: var(--accent)"
+                ></i>
               </div>
-
-              <div class="contact-item">
-                <div class="contact-icon"><i class="bi bi-telephone-fill"></i></div>
-                <div class="contact-details">
-                  <h6>Téléphone</h6>
-                  <p><a href="tel:+221774006848" style="color:var(--text-dim); text-decoration:none;">+221 77 400 68 48</a></p>
-                </div>
-              </div>
-
-              <div class="contact-item">
-                <div class="contact-icon"><i class="bi bi-geo-alt-fill"></i></div>
-                <div class="contact-details">
-                  <h6>Localisation</h6>
-                  <p>Touba, Diourbel, Sénégal</p>
-                </div>
-              </div>
-
-              <div class="contact-item">
-                <div class="contact-icon"><i class="bi bi-building"></i></div>
-                <div class="contact-details">
-                  <h6>Université</h6>
-                  <p>UCAK — Université Cheikh Ahmadou Khadim</p>
-                </div>
-              </div>
-
-              <div class="contact-item">
-                <div class="contact-icon"><i class="bi bi-clock-fill"></i></div>
-                <div class="contact-details">
-                  <h6>Disponibilité</h6>
-                  <p>Tous les jours</p>
-                </div>
-              </div>
-
-              <!-- Séparateur -->
-              <hr style="border-color: rgba(100,255,218,0.1); margin: 2rem 0;">
-
-              <!-- Réseaux sociaux -->
-              <h4 style="font-family:var(--font-title); font-size:0.9rem; color:var(--text-dim); letter-spacing:2px; margin-bottom:1rem;">
-                RETROUVEZ-MOI SUR
+              <h4
+                style="
+                  font-family: var(--font-title);
+                  color: #e6f1ff;
+                  margin-bottom: 0.3rem;
+                "
+              >
+                Touba, Sénégal
               </h4>
-              <div class="social-links">
-                <a href="https://github.com/" target="_blank" rel="noopener" aria-label="GitHub">
-                  <i class="bi bi-github"></i>
-                </a>
-                <a href="https://www.linkedin.com/in/aliou-amar-076577322?utm_source=share_via&utm_content=profile&utm_medium=member_android" target="_blank" rel="noopener" aria-label="LinkedIn">
-                  <i class="bi bi-linkedin"></i>
-                </a>
-                <a href="mailto:seydina.amar@ucak.sn" aria-label="Email">
-                  <i class="bi bi-envelope-fill"></i>
-                </a>
-                <a href="https://twitter.com/" target="_blank" rel="noopener" aria-label="Twitter/X">
-                  <i class="bi bi-twitter-x"></i>
-                </a>
-              </div>
-
-              <!-- Alerte disponibilité -->
-              <div class="alert mt-4" role="alert"
-                style="background:rgba(100,255,218,0.06); border:1px solid rgba(100,255,218,0.2); color:var(--text-dim); border-radius:8px; padding:.8rem 1rem; font-size:.875rem;">
-                <i class="bi bi-info-circle me-2" style="color:var(--accent);"></i>
-                Je réponds aux messages whatsapp  <strong style="color:var(--accent);"></strong> .
-              </div>
-
+              <p class="dim-text">Université Cheikh Ahmadou Khadim (UCAK)</p>
+              <p class="dim-text" style="font-size: 0.8rem">14°51'N, 15°53'W</p>
             </div>
           </div>
-
         </div>
-      </div>
-    </section>
+      </section>
 
-    <!-- ===== CARTE IMAGE ===== -->
-    <section class="section-padding section-alt">
-      <div class="container fade-in-up">
-        <h2 class="section-title">Ma localisation</h2>
-        <!-- Carte stylisée (image statique) -->
-        <div style="
-          background: var(--card-bg);
-          border: 1px solid rgba(100,255,218,0.15);
-          border-radius: var(--radius);
-          overflow: hidden;
-          height: 280px;
-          display: flex;
-          align-items: center;
-          justify-content: center;
-          position: relative;
-        ">
-          <!-- Grille décorative façon carte -->
-          <div style="
-            position: absolute; inset: 0;
-            background-image:
-              linear-gradient(rgba(100,255,218,0.05) 1px, transparent 1px),
-              linear-gradient(90deg, rgba(100,255,218,0.05) 1px, transparent 1px);
-            background-size: 40px 40px;
-          "></div>
+      <!-- ===== FAQ RAPIDE ===== -->
+      <section class="section-padding">
+        <div class="container">
+          <h2 class="section-title fade-in-up">Questions fréquentes</h2>
 
-          <div style="text-align:center; z-index:1;">
-            <div style="
-              width: 60px; height: 60px;
-              background: rgba(100,255,218,0.1);
-              border: 2px solid var(--accent);
-              border-radius: 50%;
-              display: flex; align-items: center; justify-content: center;
-              margin: 0 auto 1rem;
-              animation: float 3s ease-in-out infinite;
-            ">
-              <i class="bi bi-geo-alt-fill" style="font-size:1.8rem; color:var(--accent);"></i>
+          <div
+            class="accordion fade-in-up"
+            id="faqAccordion"
+            style="max-width: 700px"
+          >
+            <div
+              class="accordion-item"
+              style="
+                background: var(--card-bg);
+                border: 1px solid rgba(100, 255, 218, 0.1);
+                margin-bottom: 0.5rem;
+                border-radius: 8px !important;
+              "
+            >
+              <h2 class="accordion-header">
+                <button
+                  class="accordion-button collapsed"
+                  type="button"
+                  data-bs-toggle="collapse"
+                  data-bs-target="#faq1"
+                  style="
+                    background: var(--card-bg);
+                    color: var(--text-light);
+                    font-family: var(--font-title);
+                    font-size: 0.9rem;
+                    border-radius: 8px;
+                  "
+                >
+                  Êtes-vous disponible pour un stage ?
+                </button>
+              </h2>
+              <div
+                id="faq1"
+                class="accordion-collapse collapse"
+                data-bs-parent="#faqAccordion"
+              >
+                <div class="accordion-body" style="color: var(--text-dim)">
+                  Oui, je suis activement à la recherche d'un stage de fin
+                  d'études (L3) dans les domaines des réseaux, de la
+                  cybersécurité ou de l'administration systèmes. Durée souhaitée
+                  : 2 à 6 mois.
+                </div>
+              </div>
             </div>
-            <h4 style="font-family:var(--font-title); color:#e6f1ff; margin-bottom:.3rem;">Touba, Sénégal</h4>
-            <p class="dim-text">Université Cheikh Ahmadou Khadim (UCAK)</p>
-            <p class="dim-text" style="font-size:.8rem;">14°51'N, 15°53'W</p>
+
+            <div
+              class="accordion-item"
+              style="
+                background: var(--card-bg);
+                border: 1px solid rgba(100, 255, 218, 0.1);
+                margin-bottom: 0.5rem;
+                border-radius: 8px !important;
+              "
+            >
+              <h2 class="accordion-header">
+                <button
+                  class="accordion-button collapsed"
+                  type="button"
+                  data-bs-toggle="collapse"
+                  data-bs-target="#faq2"
+                  style="
+                    background: var(--card-bg);
+                    color: var(--text-light);
+                    font-family: var(--font-title);
+                    font-size: 0.9rem;
+                    border-radius: 8px;
+                  "
+                >
+                  Travaillez-vous en présentiel ou à distance ?
+                </button>
+              </h2>
+              <div
+                id="faq2"
+                class="accordion-collapse collapse"
+                data-bs-parent="#faqAccordion"
+              >
+                <div class="accordion-body" style="color: var(--text-dim)">
+                  Je suis ouvert aux deux modalités. Je peux travailler à
+                  distance sur des projets de développement web ou de scripting,
+                  et en présentiel dans la région de Touba/Dakar pour les
+                  missions réseaux.
+                </div>
+              </div>
+            </div>
+
+            <div
+              class="accordion-item"
+              style="
+                background: var(--card-bg);
+                border: 1px solid rgba(100, 255, 218, 0.1);
+                border-radius: 8px !important;
+              "
+            >
+              <h2 class="accordion-header">
+                <button
+                  class="accordion-button collapsed"
+                  type="button"
+                  data-bs-toggle="collapse"
+                  data-bs-target="#faq3"
+                  style="
+                    background: var(--card-bg);
+                    color: var(--text-light);
+                    font-family: var(--font-title);
+                    font-size: 0.9rem;
+                    border-radius: 8px;
+                  "
+                >
+                  Quelles certifications visez-vous ?
+                </button>
+              </h2>
+              <div
+                id="faq3"
+                class="accordion-collapse collapse"
+                data-bs-parent="#faqAccordion"
+              >
+                <div class="accordion-body" style="color: var(--text-dim)">
+                  Mes objectifs de certifications à court terme sont CCNA
+                  (Cisco), CompTIA Security+ et éventuellement la certification
+                  pfSense. À moyen terme, je vise CCNP et CEH (Certified Ethical
+                  Hacker).
+                </div>
+              </div>
+            </div>
           </div>
         </div>
-      </div>
-    </section>
+      </section>
+    </main>
 
-    <!-- ===== FAQ RAPIDE ===== -->
-    <section class="section-padding">
+    <!-- ===== FOOTER ===== -->
+    <footer>
       <div class="container">
-        <h2 class="section-title fade-in-up">Questions fréquentes</h2>
-
-        <div class="accordion fade-in-up" id="faqAccordion" style="max-width:700px;">
-
-          <div class="accordion-item" style="background:var(--card-bg); border:1px solid rgba(100,255,218,0.1); margin-bottom:.5rem; border-radius:8px!important;">
-            <h2 class="accordion-header">
-              <button class="accordion-button collapsed" type="button"
-                data-bs-toggle="collapse" data-bs-target="#faq1"
-                style="background:var(--card-bg); color:var(--text-light); font-family:var(--font-title); font-size:.9rem; border-radius:8px;">
-                Êtes-vous disponible pour un stage ?
-              </button>
-            </h2>
-            <div id="faq1" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
-              <div class="accordion-body" style="color:var(--text-dim);">
-                Oui, je suis activement à la recherche d'un stage de fin d'études (L3) dans les domaines des réseaux, de la cybersécurité ou de l'administration systèmes. Durée souhaitée : 2 à 6 mois.
-              </div>
-            </div>
-          </div>
-
-          <div class="accordion-item" style="background:var(--card-bg); border:1px solid rgba(100,255,218,0.1); margin-bottom:.5rem; border-radius:8px!important;">
-            <h2 class="accordion-header">
-              <button class="accordion-button collapsed" type="button"
-                data-bs-toggle="collapse" data-bs-target="#faq2"
-                style="background:var(--card-bg); color:var(--text-light); font-family:var(--font-title); font-size:.9rem; border-radius:8px;">
-                Travaillez-vous en présentiel ou à distance ?
-              </button>
-            </h2>
-            <div id="faq2" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
-              <div class="accordion-body" style="color:var(--text-dim);">
-                Je suis ouvert aux deux modalités. Je peux travailler à distance sur des projets de développement web ou de scripting, et en présentiel dans la région de Touba/Dakar pour les missions réseaux.
-              </div>
-            </div>
-          </div>
-
-          <div class="accordion-item" style="background:var(--card-bg); border:1px solid rgba(100,255,218,0.1); border-radius:8px!important;">
-            <h2 class="accordion-header">
-              <button class="accordion-button collapsed" type="button"
-                data-bs-toggle="collapse" data-bs-target="#faq3"
-                style="background:var(--card-bg); color:var(--text-light); font-family:var(--font-title); font-size:.9rem; border-radius:8px;">
-                Quelles certifications visez-vous ?
-              </button>
-            </h2>
-            <div id="faq3" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
-              <div class="accordion-body" style="color:var(--text-dim);">
-                Mes objectifs de certifications à court terme sont CCNA (Cisco), CompTIA Security+ et éventuellement la certification pfSense. À moyen terme, je vise CCNP et CEH (Certified Ethical Hacker).
-              </div>
-            </div>
-          </div>
-
-        </div>
+        <p>
+          Conçu et développé par <span>Seydina Aliou Amar</span> · Université
+          UCAK · 2025
+        </p>
+        <p class="mt-1" style="font-size: 0.8rem">
+          HTML5 · CSS3 · Bootstrap 5 · JavaScript Vanilla
+        </p>
       </div>
-    </section>
+    </footer>
 
-  </main>
+    <button id="back-to-top" aria-label="Retour en haut">
+      <i class="bi bi-arrow-up"></i>
+    </button>
 
-  <!-- ===== FOOTER ===== -->
-  <footer>
-    <div class="container">
-      <p>Conçu et développé par <span>Seydina Aliou Amar</span> · Université UCAK · 2025</p>
-      <p class="mt-1" style="font-size:0.8rem;">HTML5 · CSS3 · Bootstrap 5 · JavaScript Vanilla</p>
-    </div>
-  </footer>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="js/script.js"></script>
 
-  <button id="back-to-top" aria-label="Retour en haut">
-    <i class="bi bi-arrow-up"></i>
-  </button>
-
-  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
-  <script src="js/script.js"></script>
-
-  <!-- Validation étendue pour la checkbox RGPD -->
-  <script>
-    document.addEventListener('DOMContentLoaded', () => {
-      const form = document.getElementById('contact-form');
-      if (form) {
-        const originalSubmit = form.onsubmit;
-        form.addEventListener('submit', function(e) {
-          const rgpd = document.getElementById('rgpd');
-          const rgpdFeedback = document.getElementById('rgpd-feedback');
-          if (rgpd && !rgpd.checked) {
-            e.stopImmediatePropagation();
-            if (rgpdFeedback) {
-              rgpdFeedback.textContent = 'Vous devez accepter pour envoyer le formulaire.';
-              rgpdFeedback.classList.add('error');
-              rgpdFeedback.style.display = 'block';
-            }
-          }
-        }, true);
-      }
-    });
-  </script>
-</body>
+    <!-- Validation étendue pour la checkbox RGPD -->
+    <script>
+      document.addEventListener("DOMContentLoaded", () => {
+        const form = document.getElementById("contact-form");
+        if (form) {
+          const originalSubmit = form.onsubmit;
+          form.addEventListener(
+            "submit",
+            function (e) {
+              const rgpd = document.getElementById("rgpd");
+              const rgpdFeedback = document.getElementById("rgpd-feedback");
+              if (rgpd && !rgpd.checked) {
+                e.stopImmediatePropagation();
+                if (rgpdFeedback) {
+                  rgpdFeedback.textContent =
+                    "Vous devez accepter pour envoyer le formulaire.";
+                  rgpdFeedback.classList.add("error");
+                  rgpdFeedback.style.display = "block";
+                }
+              }
+            },
+            true,
+          );
+        }
+      });
+    </script>
+  </body>
 </html>

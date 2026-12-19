@@ -1,454 +1,973 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="fr">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Projets | Seydina Aliou Amar — Portfolio</title>
-  <meta name="description" content="Projets académiques et personnels de Seydina Aliou Amar en réseaux, cybersécurité et développement.">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Projets | Aliou Amar — Portfolio</title>
+    <meta
+      name="description"
+      content="Projets académiques et personnels de Seydina Aliou Amar en réseaux, cybersécurité et développement."
+    />
 
-  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
-  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
-  <link href="https://fonts.googleapis.com/css2?family=Space+Mono:ital,wght@0,400;0,700;1,400&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="css/style.css">
-</head>
-<body>
-
-  <!-- ===== NAVBAR ===== -->
-  <nav class="navbar navbar-expand-lg fixed-top">
-    <div class="container">
-      <a class="navbar-brand" href="index.html">SAA<span>.</span></a>
-      <div class="d-flex align-items-center gap-2 order-lg-last">
-        <button class="theme-toggle" id="theme-toggle" aria-label="Changer le thème">
-          <i class="bi bi-sun-fill"></i>
-        </button>
-        <button class="navbar-toggler ms-2" type="button"
-          data-bs-toggle="collapse" data-bs-target="#navMenu"
-          aria-controls="navMenu" aria-expanded="false" aria-label="Menu">
-          <span class="navbar-toggler-icon"></span>
-        </button>
-      </div>
-      <div class="collapse navbar-collapse" id="navMenu">
-        <ul class="navbar-nav ms-auto align-items-lg-center">
-          <li class="nav-item"><a class="nav-link" href="index.html">Accueil</a></li>
-          <li class="nav-item"><a class="nav-link" href="about.html">À propos</a></li>
-          <li class="nav-item"><a class="nav-link active" href="projects.html">Projets</a></li>
-          <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
-          <li class="nav-item"><a class="nav-link cv-nav-link" href="cv.pdf" download><i class="bi bi-file-earmark-pdf me-1"></i>CV PDF</a></li>
-        </ul>
-      </div>
-    </div>
-  </nav>
-
-  <!-- ===== PAGE HEADER ===== -->
-  <section style="padding: 8rem 0 4rem; background: var(--surface);">
-    <div class="container">
-      <div class="fade-in-up">
-        <p class="hero-greeting">Mes réalisations</p>
-        <h1 class="hero-name" style="font-size:clamp(2rem, 5vw, 3.5rem);">Mes <span class="accent-text">Projets</span></h1>
-        <p class="dim-text">Réalisations académiques et personnelles en réseaux, systèmes, cybersécurité, IoT, cloud et développement.</p>
-      </div>
-    </div>
-  </section>
-
-  <main>
-    <section class="section-padding">
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Space+Mono:ital,wght@0,400;0,700;1,400&family=Nunito:wght@400;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <!-- ===== NAVBAR ===== -->
+    <nav class="navbar navbar-expand-lg fixed-top">
       <div class="container">
-
-        <!-- Filtres dynamiques -->
-        <div class="filter-buttons fade-in-up">
-          <button class="filter-btn active" data-filter="all">Tout voir</button>
-          <button class="filter-btn" data-filter="securite">Cybersécurité</button>
-          <button class="filter-btn" data-filter="reseau">Réseaux</button>
-          <button class="filter-btn" data-filter="crypto">Cryptographie</button>
-          <button class="filter-btn" data-filter="web">Web / Dev</button>
-          <button class="filter-btn" data-filter="systeme">Systèmes</button>
+        <a class="navbar-brand" href="index.html">SAA<span>.</span></a>
+        <div class="d-flex align-items-center gap-2 order-lg-last">
+          <button
+            class="theme-toggle"
+            id="theme-toggle"
+            aria-label="Changer le thème"
+          >
+            <i class="bi bi-sun-fill"></i>
+          </button>
+          <button
+            class="navbar-toggler ms-2"
+            type="button"
+            data-bs-toggle="collapse"
+            data-bs-target="#navMenu"
+            aria-controls="navMenu"
+            aria-expanded="false"
+            aria-label="Menu"
+          >
+            <span class="navbar-toggler-icon"></span>
+          </button>
         </div>
-
-        <!-- Grille des projets -->
-        <div class="row g-4" id="projects-grid">
-<div class="col-md-6 col-lg-4 projet-card" data-category="reseau" style="display:flex;">
-      <div class="project-card w-100"><div class="project-icon"><i class="bi bi-wifi"></i></div>
-        <h3 class="project-title">Mémoire — Portail captif Wi-Fi sécurisé</h3><p class="project-desc">Conception d’une infrastructure Wi-Fi sécurisée avec portail captif, authentification des utilisateurs et gestion de la qualité de service. Projet de fin d’études soutenu le 5 décembre 2026, mention Très Bien.</p>
-        <div class="project-tags"><span class="project-tag">pfSense</span><span class="project-tag">FreeRADIUS</span><span class="project-tag">VLAN</span><span class="project-tag">QoS</span></div>
-      </div></div>
-<div class="col-md-6 col-lg-4 projet-card" data-category="reseau" style="display:flex;">
-      <div class="project-card w-100"><div class="project-icon"><i class="bi bi-diagram-3"></i></div>
-        <h3 class="project-title">Infrastructure IoT & Cloud multi-niveaux</h3><p class="project-desc">Conception d’une infrastructure connectant des équipements IoT à une architecture Cloud organisée sur plusieurs niveaux.</p>
-        <div class="project-tags"><span class="project-tag">IoT</span><span class="project-tag">Cloud</span><span class="project-tag">Réseaux</span></div>
-      </div></div>
-<div class="col-md-6 col-lg-4 projet-card" data-category="crypto" style="display:flex;">
-      <div class="project-card w-100"><div class="project-icon"><i class="bi bi-shield-lock"></i></div>
-        <h3 class="project-title">PKI & sécurisation TLS avec OpenSSL</h3><p class="project-desc">Mise en place d’une infrastructure à clés publiques (PKI) et sécurisation des communications à l’aide de certificats TLS.</p>
-        <div class="project-tags"><span class="project-tag">PKI</span><span class="project-tag">OpenSSL</span><span class="project-tag">TLS</span></div>
-      </div></div>
-<div class="col-md-6 col-lg-4 projet-card" data-category="systeme" style="display:flex;">
-      <div class="project-card w-100"><div class="project-icon"><i class="bi bi-hdd-network"></i></div>
-        <h3 class="project-title">Infrastructure Active Directory multi-salles</h3><p class="project-desc">Conception d’une infrastructure Windows Server multi-salles intégrant les services d’annuaire et d’administration réseau.</p>
-        <div class="project-tags"><span class="project-tag">Windows Server</span><span class="project-tag">AD DS</span><span class="project-tag">DNS</span><span class="project-tag">DHCP</span><span class="project-tag">GPO</span></div>
-      </div></div>
-<div class="col-md-6 col-lg-4 projet-card" data-category="systeme" style="display:flex;">
-      <div class="project-card w-100"><div class="project-icon"><i class="bi bi-server"></i></div>
-        <h3 class="project-title">Serveur de production « Touba-Tech »</h3><p class="project-desc">Déploiement et administration d’un serveur de production sous Linux avancé.</p>
-        <div class="project-tags"><span class="project-tag">Linux</span><span class="project-tag">Administration système</span></div>
-      </div></div>
-<div class="col-md-6 col-lg-4 projet-card" data-category="reseau" style="display:flex;">
-      <div class="project-card w-100"><div class="project-icon"><i class="bi bi-diagram-2"></i></div>
-        <h3 class="project-title">Réseau d’entreprise sécurisé</h3><p class="project-desc">Étude et conception d’un réseau d’entreprise intégrant des mécanismes de sécurité et de segmentation.</p>
-        <div class="project-tags"><span class="project-tag">Réseaux</span><span class="project-tag">Sécurité</span></div>
-      </div></div>
-<div class="col-md-6 col-lg-4 projet-card" data-category="securite" style="display:flex;">
-      <div class="project-card w-100"><div class="project-icon"><i class="bi bi-shield-check"></i></div>
-        <h3 class="project-title">Architecture ZTNA — CHN Matlaboul Fawzaini</h3><p class="project-desc">Laboratoire de contrôle d’accès distant avec Pomerium, Keycloak, MFA TOTP et centralisation des journaux de sécurité avec Wazuh.</p>
-        <div class="project-tags"><span class="project-tag">Pomerium</span><span class="project-tag">Keycloak</span><span class="project-tag">MFA</span><span class="project-tag">Wazuh</span></div>
-      </div></div>
-<div class="col-md-6 col-lg-4 projet-card" data-category="web" style="display:flex;">
-      <div class="project-card w-100"><div class="project-icon"><i class="bi bi-kanban"></i></div>
-        <h3 class="project-title">My Life OS</h3><p class="project-desc">Application de gestion personnelle avec backend FastAPI, base SQLite et interface React.</p>
-        <div class="project-tags"><span class="project-tag">FastAPI</span><span class="project-tag">React</span><span class="project-tag">SQLite</span></div>
-      </div></div>
-<div class="col-md-6 col-lg-4 projet-card" data-category="web" style="display:flex;">
-      <div class="project-card w-100"><div class="project-icon"><i class="bi bi-mic"></i></div>
-        <h3 class="project-title">SUTURA VOIX</h3><p class="project-desc">Plateforme numérique en cours de développement, travaillée progressivement avec un objectif de version prête à déployer.</p>
-        <div class="project-tags"><span class="project-tag">Développement web</span><span class="project-tag">Prototype</span></div>
-      </div></div>
-
-
-          <div class="col-md-6 col-lg-4 projet-card" data-category="reseau" style="display:flex;">
-            <div class="project-card w-100"><div class="project-icon"><i class="bi bi-wifi"></i></div>
-              <h3 class="project-title">Portail captif intégré — UCAK</h3>
-              <p class="project-desc">Solution d’authentification par tickets temporels, segmentation VLAN et gestion QoS du réseau universitaire.</p>
-              <div class="project-tags"><span class="project-tag">pfSense</span><span class="project-tag">FreeRADIUS</span><span class="project-tag">daloRADIUS</span><span class="project-tag">VLAN</span><span class="project-tag">QoS</span></div>
-            </div>
-          </div>
-          <div class="col-md-6 col-lg-4 projet-card" data-category="securite" style="display:flex;">
-            <div class="project-card w-100"><div class="project-icon"><i class="bi bi-shield-lock"></i></div>
-              <h3 class="project-title">Architecture ZTNA — CHN Matlaboul Fawzaini</h3>
-              <p class="project-desc">Contrôle d’accès distant aux applications avec authentification centralisée, MFA et journalisation des événements de sécurité.</p>
-              <div class="project-tags"><span class="project-tag">Pomerium</span><span class="project-tag">Keycloak</span><span class="project-tag">MFA TOTP</span><span class="project-tag">Wazuh</span><span class="project-tag">pfSense</span></div>
-            </div>
-          </div>
-          <div class="col-md-6 col-lg-4 projet-card" data-category="web" style="display:flex;">
-            <div class="project-card w-100"><div class="project-icon"><i class="bi bi-kanban"></i></div>
-              <h3 class="project-title">My Life OS</h3>
-              <p class="project-desc">Application de gestion personnelle avec backend FastAPI, base SQLite et interface React ; backend hébergé sur Render.</p>
-              <div class="project-tags"><span class="project-tag">FastAPI</span><span class="project-tag">React</span><span class="project-tag">SQLite</span><span class="project-tag">Render</span></div>
-            </div>
-          </div>
-          <div class="col-md-6 col-lg-4 projet-card" data-category="web" style="display:flex;">
-            <div class="project-card w-100"><div class="project-icon"><i class="bi bi-mic"></i></div>
-              <h3 class="project-title">SUTURA VOIX</h3>
-              <p class="project-desc">Plateforme numérique en cours de développement, avec une démarche progressive vers une version de production.</p>
-              <div class="project-tags"><span class="project-tag">Développement web</span><span class="project-tag">Prototype</span></div>
-            </div>
-          </div>
-
-          <!-- Projet 1 : pfSense -->
-          <div class="col-md-6 col-lg-4 projet-card" data-category="securite" style="display:flex;">
-            <div class="project-card w-100">
-              <div class="project-icon"><i class="bi bi-shield-check"></i></div>
-              <h3 class="project-title">Infrastructure Sécurisée pfSense</h3>
-              <p class="project-desc">
-                Déploiement complet d'une infrastructure réseau sécurisée en environnement virtualisé (VirtualBox).
-                Mise en place de pfSense CE, règles de firewall, NAT, OpenVPN avec CA, Suricata IDS/IPS,
-                Squid/SquidGuard proxy et Softflowd pour le monitoring NetFlow.
-              </p>
-              <div class="project-tags">
-                <span class="project-tag">pfSense CE</span>
-                <span class="project-tag">OpenVPN</span>
-                <span class="project-tag">Suricata</span>
-                <span class="project-tag">Squid</span>
-                <span class="project-tag">VirtualBox</span>
-                <span class="project-tag">Kali Linux</span>
-              </div>
-              <div class="project-links mt-auto">
-                <a href="#" aria-label="GitHub" data-bs-toggle="modal" data-bs-target="#modal-pfsense"><i class="bi bi-info-circle"></i> Détails</a>
-              </div>
-            </div>
-          </div>
-
-          <!-- Projet 2 : EIGRP -->
-          <div class="col-md-6 col-lg-4 projet-card" data-category="reseau" style="display:flex;">
-            <div class="project-card w-100">
-              <div class="project-icon"><i class="bi bi-router"></i></div>
-              <h3 class="project-title">Routage Dynamique EIGRP</h3>
-              <p class="project-desc">
-                Lab de routage dynamique avec 3 routeurs Cisco configurés en EIGRP sous Packet Tracer.
-                Configuration des métriques composites, redistribution de routes et vérification
-                de la convergence du protocole.
-              </p>
-              <div class="project-tags">
-                <span class="project-tag">EIGRP</span>
-                <span class="project-tag">Cisco IOS</span>
-                <span class="project-tag">Packet Tracer</span>
-                <span class="project-tag">Routage</span>
-              </div>
-              <div class="project-links mt-auto">
-                <a href="#" aria-label="Détails" data-bs-toggle="modal" data-bs-target="#modal-eigrp"><i class="bi bi-info-circle"></i> Détails</a>
-              </div>
-            </div>
-          </div>
-
-          <!-- Projet 3 : PKI / TLS -->
-          <div class="col-md-6 col-lg-4 projet-card" data-category="crypto" style="display:flex;">
-            <div class="project-card w-100">
-              <div class="project-icon"><i class="bi bi-key-fill"></i></div>
-              <h3 class="project-title">PKI / TLS avec OpenSSL</h3>
-              <p class="project-desc">
-                Mise en place d'une PKI complète : création d'une CA racine, génération de certificats X.509,
-                configuration TLS 1.3 sur Apache. Présentation jury académique avec document Q&amp;A
-                formaté en PDF via ReportLab.
-              </p>
-              <div class="project-tags">
-                <span class="project-tag">OpenSSL</span>
-                <span class="project-tag">PKI / X.509</span>
-                <span class="project-tag">TLS 1.3</span>
-                <span class="project-tag">Apache</span>
-                <span class="project-tag">Python</span>
-              </div>
-              <div class="project-links mt-auto">
-                <a href="#" aria-label="Détails" data-bs-toggle="modal" data-bs-target="#modal-pki"><i class="bi bi-info-circle"></i> Détails</a>
-              </div>
-            </div>
-          </div>
-
-          <!-- Projet 4 : HSRP/GLBP -->
-          <div class="col-md-6 col-lg-4 projet-card" data-category="reseau" style="display:flex;">
-            <div class="project-card w-100">
-              <div class="project-icon"><i class="bi bi-hdd-network"></i></div>
-              <h3 class="project-title">Haute Disponibilité HSRP / GLBP</h3>
-              <p class="project-desc">
-                Lab de haute disponibilité réseau dans le cadre de la formation GrayUnit Cybersécurité
-                (Dr. Soidridine Moussa Moindze). Configuration de HSRP et GLBP sur GNS3 avec basculement
-                automatique et répartition de charge.
-              </p>
-              <div class="project-tags">
-                <span class="project-tag">HSRP</span>
-                <span class="project-tag">GLBP</span>
-                <span class="project-tag">GNS3</span>
-                <span class="project-tag">Haute dispo.</span>
-              </div>
-              <div class="project-links mt-auto">
-                <a href="#" aria-label="Détails"><i class="bi bi-info-circle"></i> Détails</a>
-              </div>
-            </div>
-          </div>
-
-          <!-- Projet 5 : Portfolio Web -->
-          <div class="col-md-6 col-lg-4 projet-card" data-category="web" style="display:flex;">
-            <div class="project-card w-100">
-              <div class="project-icon"><i class="bi bi-globe2"></i></div>
-              <h3 class="project-title">Portfolio Personnel — Ce Site</h3>
-              <p class="project-desc">
-                Conception et développement d'un portfolio web responsive de 4 pages. Dark/light mode,
-                animations au scroll, filtres dynamiques, validation de formulaire JS vanilla.
-                Déployé sur GitHub Pages.
-              </p>
-              <div class="project-tags">
-                <span class="project-tag">HTML5</span>
-                <span class="project-tag">CSS3</span>
-                <span class="project-tag">Bootstrap 5</span>
-                <span class="project-tag">JavaScript</span>
-                <span class="project-tag">GitHub Pages</span>
-              </div>
-              <div class="project-links mt-auto">
-                <a href="https://github.com/" target="_blank" rel="noopener" aria-label="GitHub">
-                  <i class="bi bi-github"></i> GitHub
-                </a>
-              </div>
-            </div>
-          </div>
-
-          <!-- Projet 6 : Scripting Python -->
-          <div class="col-md-6 col-lg-4 projet-card" data-category="systeme" style="display:flex;">
-            <div class="project-card w-100">
-              <div class="project-icon"><i class="bi bi-terminal-fill"></i></div>
-              <h3 class="project-title">Scripts d'Automatisation Python</h3>
-              <p class="project-desc">
-                Développement de scripts Python pour l'automatisation : envoi d'emails SMTP, génération
-                de rapports PDF (ReportLab), traitement de fichiers DOCX et manipulation XML.
-              </p>
-              <div class="project-tags">
-                <span class="project-tag">Python</span>
-                <span class="project-tag">SMTP</span>
-                <span class="project-tag">ReportLab</span>
-                <span class="project-tag">XML</span>
-                <span class="project-tag">Bash</span>
-              </div>
-              <div class="project-links mt-auto">
-                <a href="https://github.com/" target="_blank" rel="noopener" aria-label="GitHub">
-                  <i class="bi bi-github"></i> GitHub
-                </a>
-              </div>
-            </div>
-          </div>
-
-        </div><!-- fin row -->
-
-        <!-- Message aucun résultat -->
-        <div id="no-results" style="display:none; text-align:center; padding:3rem; color:var(--text-dim);">
-          <i class="bi bi-search" style="font-size:2rem; margin-bottom:1rem; display:block;"></i>
-          <p>Aucun projet dans cette catégorie pour le moment.</p>
+        <div class="collapse navbar-collapse" id="navMenu">
+          <ul class="navbar-nav ms-auto align-items-lg-center">
+            <li class="nav-item">
+              <a class="nav-link" href="index.html">Accueil</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="about.html">À propos</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link active" href="projects.html">Projets</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="contact.html">Contact</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link cv-nav-link" href="cv.pdf" download
+                ><i class="bi bi-file-earmark-pdf me-1"></i>CV PDF</a
+              >
+            </li>
+          </ul>
         </div>
+      </div>
+    </nav>
 
+    <!-- ===== PAGE HEADER ===== -->
+    <section style="padding: 8rem 0 4rem; background: var(--surface)">
+      <div class="container">
+        <div class="fade-in-up">
+          <p class="hero-greeting">Mes réalisations</p>
+          <h1 class="hero-name" style="font-size: clamp(2rem, 5vw, 3.5rem)">
+            Mes <span class="accent-text">Projets</span>
+          </h1>
+          <p class="dim-text">
+            Réalisations académiques et personnelles en réseaux, systèmes,
+            cybersécurité, IoT, cloud et développement.
+          </p>
+        </div>
       </div>
     </section>
 
-    <!-- ===== MODAL : pfSense ===== -->
-    <div class="modal fade" id="modal-pfsense" tabindex="-1" aria-labelledby="modal-pfsense-label" aria-hidden="true">
-      <div class="modal-dialog modal-lg modal-dialog-centered">
-        <div class="modal-content" style="background:var(--card-bg); border:1px solid rgba(100,255,218,0.2); color:var(--text-light);">
-          <div class="modal-header" style="border-bottom:1px solid rgba(100,255,218,0.1);">
-            <h5 class="modal-title" id="modal-pfsense-label" style="font-family:var(--font-title); color:var(--accent);">
-              <i class="bi bi-shield-check me-2"></i>Infrastructure Sécurisée pfSense
-            </h5>
-            <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Fermer"></button>
+    <main>
+      <section class="section-padding">
+        <div class="container">
+          <!-- Filtres dynamiques -->
+          <div class="filter-buttons fade-in-up">
+            <button class="filter-btn active" data-filter="all">
+              Tout voir
+            </button>
+            <button class="filter-btn" data-filter="securite">
+              Cybersécurité
+            </button>
+            <button class="filter-btn" data-filter="reseau">Réseaux</button>
+            <button class="filter-btn" data-filter="crypto">
+              Cryptographie
+            </button>
+            <button class="filter-btn" data-filter="web">Web / Dev</button>
+            <button class="filter-btn" data-filter="systeme">Systèmes</button>
           </div>
-          <div class="modal-body">
-            <div class="mb-3">
-              <span class="badge me-1" style="background:rgba(100,255,218,0.1); color:var(--accent); border:1px solid var(--accent);">Cybersécurité</span>
-              <span class="badge" style="background:rgba(247,183,49,0.1); color:var(--accent2); border:1px solid var(--accent2);">Projet L3</span>
+
+          <!-- Grille des projets -->
+          <div class="row g-4" id="projects-grid">
+            <div
+              class="col-md-6 col-lg-4 projet-card"
+              data-category="reseau"
+              style="display: flex"
+            >
+              <div class="project-card w-100">
+                <div class="project-icon"><i class="bi bi-wifi"></i></div>
+                <h3 class="project-title">
+                  Mémoire — Portail captif Wi-Fi sécurisé
+                </h3>
+                <p class="project-desc">
+                  Conception d’une infrastructure Wi-Fi sécurisée avec portail
+                  captif, authentification des utilisateurs et gestion de la
+                  qualité de service. Projet de fin d’études soutenu le 5
+                  décembre 2026, mention Très Bien.
+                </p>
+                <div class="project-tags">
+                  <span class="project-tag">pfSense</span
+                  ><span class="project-tag">FreeRADIUS</span
+                  ><span class="project-tag">VLAN</span
+                  ><span class="project-tag">QoS</span>
+                </div>
+              </div>
             </div>
-            <h6 style="color:var(--accent2); font-family:var(--font-title);">CONTEXTE</h6>
-            <p style="color:var(--text-dim);">Projet de fin de module Sécurité Réseau sous la supervision de M. NDIAYE à l'Université UCAK.</p>
-            <h6 style="color:var(--accent2); font-family:var(--font-title);">ARCHITECTURE</h6>
-            <p style="color:var(--text-dim);">Deux machines virtuelles VirtualBox : pfSense CE (routeur/firewall) et Kali Linux (station cliente). Simulation d'un réseau LAN/WAN avec zone DMZ.</p>
-            <h6 style="color:var(--accent2); font-family:var(--font-title);">FONCTIONNALITÉS IMPLÉMENTÉES</h6>
-            <ul style="color:var(--text-dim);">
-              <li>Règles de firewall et NAT/PAT</li>
-              <li>OpenVPN avec autorité de certification interne</li>
-              <li>Suricata en mode IDS puis IPS</li>
-              <li>Squid + SquidGuard : proxy transparent et filtrage de contenu</li>
-              <li>Softflowd + Ntopng : monitoring NetFlow</li>
-            </ul>
-            <h6 style="color:var(--accent2); font-family:var(--font-title);">LIVRABLES</h6>
-            <p style="color:var(--text-dim);">Rapport Word, diagramme de topologie réseau, captures d'écran de configuration, email de soumission à l'enseignant.</p>
+            <div
+              class="col-md-6 col-lg-4 projet-card"
+              data-category="reseau"
+              style="display: flex"
+            >
+              <div class="project-card w-100">
+                <div class="project-icon"><i class="bi bi-diagram-3"></i></div>
+                <h3 class="project-title">
+                  Infrastructure IoT & Cloud multi-niveaux
+                </h3>
+                <p class="project-desc">
+                  Conception d’une infrastructure connectant des équipements IoT
+                  à une architecture Cloud organisée sur plusieurs niveaux.
+                </p>
+                <div class="project-tags">
+                  <span class="project-tag">IoT</span
+                  ><span class="project-tag">Cloud</span
+                  ><span class="project-tag">Réseaux</span>
+                </div>
+              </div>
+            </div>
+            <div
+              class="col-md-6 col-lg-4 projet-card"
+              data-category="crypto"
+              style="display: flex"
+            >
+              <div class="project-card w-100">
+                <div class="project-icon">
+                  <i class="bi bi-shield-lock"></i>
+                </div>
+                <h3 class="project-title">
+                  PKI & sécurisation TLS avec OpenSSL
+                </h3>
+                <p class="project-desc">
+                  Mise en place d’une infrastructure à clés publiques (PKI) et
+                  sécurisation des communications à l’aide de certificats TLS.
+                </p>
+                <div class="project-tags">
+                  <span class="project-tag">PKI</span
+                  ><span class="project-tag">OpenSSL</span
+                  ><span class="project-tag">TLS</span>
+                </div>
+              </div>
+            </div>
+            <div
+              class="col-md-6 col-lg-4 projet-card"
+              data-category="systeme"
+              style="display: flex"
+            >
+              <div class="project-card w-100">
+                <div class="project-icon">
+                  <i class="bi bi-hdd-network"></i>
+                </div>
+                <h3 class="project-title">
+                  Infrastructure Active Directory multi-salles
+                </h3>
+                <p class="project-desc">
+                  Conception d’une infrastructure Windows Server multi-salles
+                  intégrant les services d’annuaire et d’administration réseau.
+                </p>
+                <div class="project-tags">
+                  <span class="project-tag">Windows Server</span
+                  ><span class="project-tag">AD DS</span
+                  ><span class="project-tag">DNS</span
+                  ><span class="project-tag">DHCP</span
+                  ><span class="project-tag">GPO</span>
+                </div>
+              </div>
+            </div>
+            <div
+              class="col-md-6 col-lg-4 projet-card"
+              data-category="systeme"
+              style="display: flex"
+            >
+              <div class="project-card w-100">
+                <div class="project-icon"><i class="bi bi-server"></i></div>
+                <h3 class="project-title">
+                  Serveur de production « Touba-Tech »
+                </h3>
+                <p class="project-desc">
+                  Déploiement et administration d’un serveur de production sous
+                  Linux avancé.
+                </p>
+                <div class="project-tags">
+                  <span class="project-tag">Linux</span
+                  ><span class="project-tag">Administration système</span>
+                </div>
+              </div>
+            </div>
+            <div
+              class="col-md-6 col-lg-4 projet-card"
+              data-category="reseau"
+              style="display: flex"
+            >
+              <div class="project-card w-100">
+                <div class="project-icon"><i class="bi bi-diagram-2"></i></div>
+                <h3 class="project-title">Réseau d’entreprise sécurisé</h3>
+                <p class="project-desc">
+                  Étude et conception d’un réseau d’entreprise intégrant des
+                  mécanismes de sécurité et de segmentation.
+                </p>
+                <div class="project-tags">
+                  <span class="project-tag">Réseaux</span
+                  ><span class="project-tag">Sécurité</span>
+                </div>
+              </div>
+            </div>
+            <div
+              class="col-md-6 col-lg-4 projet-card"
+              data-category="securite"
+              style="display: flex"
+            >
+              <div class="project-card w-100">
+                <div class="project-icon">
+                  <i class="bi bi-shield-check"></i>
+                </div>
+                <h3 class="project-title">
+                  Architecture ZTNA — CHN Matlaboul Fawzaini
+                </h3>
+                <p class="project-desc">
+                  Laboratoire de contrôle d’accès distant avec Pomerium,
+                  Keycloak, MFA TOTP et centralisation des journaux de sécurité
+                  avec Wazuh.
+                </p>
+                <div class="project-tags">
+                  <span class="project-tag">Pomerium</span
+                  ><span class="project-tag">Keycloak</span
+                  ><span class="project-tag">MFA</span
+                  ><span class="project-tag">Wazuh</span>
+                </div>
+              </div>
+            </div>
+            <div
+              class="col-md-6 col-lg-4 projet-card"
+              data-category="web"
+              style="display: flex"
+            >
+              <div class="project-card w-100">
+                <div class="project-icon"><i class="bi bi-kanban"></i></div>
+                <h3 class="project-title">My Life OS</h3>
+                <p class="project-desc">
+                  Application de gestion personnelle avec backend FastAPI, base
+                  SQLite et interface React.
+                </p>
+                <div class="project-tags">
+                  <span class="project-tag">FastAPI</span
+                  ><span class="project-tag">React</span
+                  ><span class="project-tag">SQLite</span>
+                </div>
+              </div>
+            </div>
+            <div
+              class="col-md-6 col-lg-4 projet-card"
+              data-category="web"
+              style="display: flex"
+            >
+              <div class="project-card w-100">
+                <div class="project-icon"><i class="bi bi-mic"></i></div>
+                <h3 class="project-title">SUTURA VOIX</h3>
+                <p class="project-desc">
+                  Plateforme numérique en cours de développement, travaillée
+                  progressivement avec un objectif de version prête à déployer.
+                </p>
+                <div class="project-tags">
+                  <span class="project-tag">Développement web</span
+                  ><span class="project-tag">Prototype</span>
+                </div>
+              </div>
+            </div>
+
+            <div
+              class="col-md-6 col-lg-4 projet-card"
+              data-category="reseau"
+              style="display: flex"
+            >
+              <div class="project-card w-100">
+                <div class="project-icon"><i class="bi bi-wifi"></i></div>
+                <h3 class="project-title">Portail captif intégré — UCAK</h3>
+                <p class="project-desc">
+                  Solution d’authentification par tickets temporels,
+                  segmentation VLAN et gestion QoS du réseau universitaire.
+                </p>
+                <div class="project-tags">
+                  <span class="project-tag">pfSense</span
+                  ><span class="project-tag">FreeRADIUS</span
+                  ><span class="project-tag">daloRADIUS</span
+                  ><span class="project-tag">VLAN</span
+                  ><span class="project-tag">QoS</span>
+                </div>
+              </div>
+            </div>
+            <div
+              class="col-md-6 col-lg-4 projet-card"
+              data-category="securite"
+              style="display: flex"
+            >
+              <div class="project-card w-100">
+                <div class="project-icon">
+                  <i class="bi bi-shield-lock"></i>
+                </div>
+                <h3 class="project-title">
+                  Architecture ZTNA — CHN Matlaboul Fawzaini
+                </h3>
+                <p class="project-desc">
+                  Contrôle d’accès distant aux applications avec
+                  authentification centralisée, MFA et journalisation des
+                  événements de sécurité.
+                </p>
+                <div class="project-tags">
+                  <span class="project-tag">Pomerium</span
+                  ><span class="project-tag">Keycloak</span
+                  ><span class="project-tag">MFA TOTP</span
+                  ><span class="project-tag">Wazuh</span
+                  ><span class="project-tag">pfSense</span>
+                </div>
+              </div>
+            </div>
+            <div
+              class="col-md-6 col-lg-4 projet-card"
+              data-category="web"
+              style="display: flex"
+            >
+              <div class="project-card w-100">
+                <div class="project-icon"><i class="bi bi-kanban"></i></div>
+                <h3 class="project-title">My Life OS</h3>
+                <p class="project-desc">
+                  Application de gestion personnelle avec backend FastAPI, base
+                  SQLite et interface React ; backend hébergé sur Render.
+                </p>
+                <div class="project-tags">
+                  <span class="project-tag">FastAPI</span
+                  ><span class="project-tag">React</span
+                  ><span class="project-tag">SQLite</span
+                  ><span class="project-tag">Render</span>
+                </div>
+              </div>
+            </div>
+            <div
+              class="col-md-6 col-lg-4 projet-card"
+              data-category="web"
+              style="display: flex"
+            >
+              <div class="project-card w-100">
+                <div class="project-icon"><i class="bi bi-mic"></i></div>
+                <h3 class="project-title">SUTURA VOIX</h3>
+                <p class="project-desc">
+                  Plateforme numérique en cours de développement, avec une
+                  démarche progressive vers une version de production.
+                </p>
+                <div class="project-tags">
+                  <span class="project-tag">Développement web</span
+                  ><span class="project-tag">Prototype</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- Projet 1 : pfSense -->
+            <div
+              class="col-md-6 col-lg-4 projet-card"
+              data-category="securite"
+              style="display: flex"
+            >
+              <div class="project-card w-100">
+                <div class="project-icon">
+                  <i class="bi bi-shield-check"></i>
+                </div>
+                <h3 class="project-title">Infrastructure Sécurisée pfSense</h3>
+                <p class="project-desc">
+                  Déploiement complet d'une infrastructure réseau sécurisée en
+                  environnement virtualisé (VirtualBox). Mise en place de
+                  pfSense CE, règles de firewall, NAT, OpenVPN avec CA, Suricata
+                  IDS/IPS, Squid/SquidGuard proxy et Softflowd pour le
+                  monitoring NetFlow.
+                </p>
+                <div class="project-tags">
+                  <span class="project-tag">pfSense CE</span>
+                  <span class="project-tag">OpenVPN</span>
+                  <span class="project-tag">Suricata</span>
+                  <span class="project-tag">Squid</span>
+                  <span class="project-tag">VirtualBox</span>
+                  <span class="project-tag">Kali Linux</span>
+                </div>
+                <div class="project-links mt-auto">
+                  <a
+                    href="#"
+                    aria-label="GitHub"
+                    data-bs-toggle="modal"
+                    data-bs-target="#modal-pfsense"
+                    ><i class="bi bi-info-circle"></i> Détails</a
+                  >
+                </div>
+              </div>
+            </div>
+
+            <!-- Projet 2 : EIGRP -->
+            <div
+              class="col-md-6 col-lg-4 projet-card"
+              data-category="reseau"
+              style="display: flex"
+            >
+              <div class="project-card w-100">
+                <div class="project-icon"><i class="bi bi-router"></i></div>
+                <h3 class="project-title">Routage Dynamique EIGRP</h3>
+                <p class="project-desc">
+                  Lab de routage dynamique avec 3 routeurs Cisco configurés en
+                  EIGRP sous Packet Tracer. Configuration des métriques
+                  composites, redistribution de routes et vérification de la
+                  convergence du protocole.
+                </p>
+                <div class="project-tags">
+                  <span class="project-tag">EIGRP</span>
+                  <span class="project-tag">Cisco IOS</span>
+                  <span class="project-tag">Packet Tracer</span>
+                  <span class="project-tag">Routage</span>
+                </div>
+                <div class="project-links mt-auto">
+                  <a
+                    href="#"
+                    aria-label="Détails"
+                    data-bs-toggle="modal"
+                    data-bs-target="#modal-eigrp"
+                    ><i class="bi bi-info-circle"></i> Détails</a
+                  >
+                </div>
+              </div>
+            </div>
+
+            <!-- Projet 3 : PKI / TLS -->
+            <div
+              class="col-md-6 col-lg-4 projet-card"
+              data-category="crypto"
+              style="display: flex"
+            >
+              <div class="project-card w-100">
+                <div class="project-icon"><i class="bi bi-key-fill"></i></div>
+                <h3 class="project-title">PKI / TLS avec OpenSSL</h3>
+                <p class="project-desc">
+                  Mise en place d'une PKI complète : création d'une CA racine,
+                  génération de certificats X.509, configuration TLS 1.3 sur
+                  Apache. Présentation jury académique avec document Q&amp;A
+                  formaté en PDF via ReportLab.
+                </p>
+                <div class="project-tags">
+                  <span class="project-tag">OpenSSL</span>
+                  <span class="project-tag">PKI / X.509</span>
+                  <span class="project-tag">TLS 1.3</span>
+                  <span class="project-tag">Apache</span>
+                  <span class="project-tag">Python</span>
+                </div>
+                <div class="project-links mt-auto">
+                  <a
+                    href="#"
+                    aria-label="Détails"
+                    data-bs-toggle="modal"
+                    data-bs-target="#modal-pki"
+                    ><i class="bi bi-info-circle"></i> Détails</a
+                  >
+                </div>
+              </div>
+            </div>
+
+            <!-- Projet 4 : HSRP/GLBP -->
+            <div
+              class="col-md-6 col-lg-4 projet-card"
+              data-category="reseau"
+              style="display: flex"
+            >
+              <div class="project-card w-100">
+                <div class="project-icon">
+                  <i class="bi bi-hdd-network"></i>
+                </div>
+                <h3 class="project-title">Haute Disponibilité HSRP / GLBP</h3>
+                <p class="project-desc">
+                  Lab de haute disponibilité réseau dans le cadre de la
+                  formation GrayUnit Cybersécurité (Dr. Soidridine Moussa
+                  Moindze). Configuration de HSRP et GLBP sur GNS3 avec
+                  basculement automatique et répartition de charge.
+                </p>
+                <div class="project-tags">
+                  <span class="project-tag">HSRP</span>
+                  <span class="project-tag">GLBP</span>
+                  <span class="project-tag">GNS3</span>
+                  <span class="project-tag">Haute dispo.</span>
+                </div>
+                <div class="project-links mt-auto">
+                  <a href="#" aria-label="Détails"
+                    ><i class="bi bi-info-circle"></i> Détails</a
+                  >
+                </div>
+              </div>
+            </div>
+
+            <!-- Projet 5 : Portfolio Web -->
+            <div
+              class="col-md-6 col-lg-4 projet-card"
+              data-category="web"
+              style="display: flex"
+            >
+              <div class="project-card w-100">
+                <div class="project-icon"><i class="bi bi-globe2"></i></div>
+                <h3 class="project-title">Portfolio Personnel — Ce Site</h3>
+                <p class="project-desc">
+                  Conception et développement d'un portfolio web responsive de 4
+                  pages. Dark/light mode, animations au scroll, filtres
+                  dynamiques, validation de formulaire JS vanilla. Déployé sur
+                  GitHub Pages.
+                </p>
+                <div class="project-tags">
+                  <span class="project-tag">HTML5</span>
+                  <span class="project-tag">CSS3</span>
+                  <span class="project-tag">Bootstrap 5</span>
+                  <span class="project-tag">JavaScript</span>
+                  <span class="project-tag">GitHub Pages</span>
+                </div>
+                <div class="project-links mt-auto">
+                  <a
+                    href="https://github.com/"
+                    target="_blank"
+                    rel="noopener"
+                    aria-label="GitHub"
+                  >
+                    <i class="bi bi-github"></i> GitHub
+                  </a>
+                </div>
+              </div>
+            </div>
+
+            <!-- Projet 6 : Scripting Python -->
+            <div
+              class="col-md-6 col-lg-4 projet-card"
+              data-category="systeme"
+              style="display: flex"
+            >
+              <div class="project-card w-100">
+                <div class="project-icon">
+                  <i class="bi bi-terminal-fill"></i>
+                </div>
+                <h3 class="project-title">Scripts d'Automatisation Python</h3>
+                <p class="project-desc">
+                  Développement de scripts Python pour l'automatisation : envoi
+                  d'emails SMTP, génération de rapports PDF (ReportLab),
+                  traitement de fichiers DOCX et manipulation XML.
+                </p>
+                <div class="project-tags">
+                  <span class="project-tag">Python</span>
+                  <span class="project-tag">SMTP</span>
+                  <span class="project-tag">ReportLab</span>
+                  <span class="project-tag">XML</span>
+                  <span class="project-tag">Bash</span>
+                </div>
+                <div class="project-links mt-auto">
+                  <a
+                    href="https://github.com/"
+                    target="_blank"
+                    rel="noopener"
+                    aria-label="GitHub"
+                  >
+                    <i class="bi bi-github"></i> GitHub
+                  </a>
+                </div>
+              </div>
+            </div>
           </div>
-          <div class="modal-footer" style="border-top:1px solid rgba(100,255,218,0.1);">
-            <button type="button" class="btn-primary-custom" data-bs-dismiss="modal">Fermer</button>
+          <!-- fin row -->
+
+          <!-- Message aucun résultat -->
+          <div
+            id="no-results"
+            style="
+              display: none;
+              text-align: center;
+              padding: 3rem;
+              color: var(--text-dim);
+            "
+          >
+            <i
+              class="bi bi-search"
+              style="font-size: 2rem; margin-bottom: 1rem; display: block"
+            ></i>
+            <p>Aucun projet dans cette catégorie pour le moment.</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===== MODAL : pfSense ===== -->
+      <div
+        class="modal fade"
+        id="modal-pfsense"
+        tabindex="-1"
+        aria-labelledby="modal-pfsense-label"
+        aria-hidden="true"
+      >
+        <div class="modal-dialog modal-lg modal-dialog-centered">
+          <div
+            class="modal-content"
+            style="
+              background: var(--card-bg);
+              border: 1px solid rgba(100, 255, 218, 0.2);
+              color: var(--text-light);
+            "
+          >
+            <div
+              class="modal-header"
+              style="border-bottom: 1px solid rgba(100, 255, 218, 0.1)"
+            >
+              <h5
+                class="modal-title"
+                id="modal-pfsense-label"
+                style="font-family: var(--font-title); color: var(--accent)"
+              >
+                <i class="bi bi-shield-check me-2"></i>Infrastructure Sécurisée
+                pfSense
+              </h5>
+              <button
+                type="button"
+                class="btn-close btn-close-white"
+                data-bs-dismiss="modal"
+                aria-label="Fermer"
+              ></button>
+            </div>
+            <div class="modal-body">
+              <div class="mb-3">
+                <span
+                  class="badge me-1"
+                  style="
+                    background: rgba(100, 255, 218, 0.1);
+                    color: var(--accent);
+                    border: 1px solid var(--accent);
+                  "
+                  >Cybersécurité</span
+                >
+                <span
+                  class="badge"
+                  style="
+                    background: rgba(247, 183, 49, 0.1);
+                    color: var(--accent2);
+                    border: 1px solid var(--accent2);
+                  "
+                  >Projet L3</span
+                >
+              </div>
+              <h6 style="color: var(--accent2); font-family: var(--font-title)">
+                CONTEXTE
+              </h6>
+              <p style="color: var(--text-dim)">
+                Projet de fin de module Sécurité Réseau sous la supervision de
+                M. NDIAYE à l'Université UCAK.
+              </p>
+              <h6 style="color: var(--accent2); font-family: var(--font-title)">
+                ARCHITECTURE
+              </h6>
+              <p style="color: var(--text-dim)">
+                Deux machines virtuelles VirtualBox : pfSense CE
+                (routeur/firewall) et Kali Linux (station cliente). Simulation
+                d'un réseau LAN/WAN avec zone DMZ.
+              </p>
+              <h6 style="color: var(--accent2); font-family: var(--font-title)">
+                FONCTIONNALITÉS IMPLÉMENTÉES
+              </h6>
+              <ul style="color: var(--text-dim)">
+                <li>Règles de firewall et NAT/PAT</li>
+                <li>OpenVPN avec autorité de certification interne</li>
+                <li>Suricata en mode IDS puis IPS</li>
+                <li>
+                  Squid + SquidGuard : proxy transparent et filtrage de contenu
+                </li>
+                <li>Softflowd + Ntopng : monitoring NetFlow</li>
+              </ul>
+              <h6 style="color: var(--accent2); font-family: var(--font-title)">
+                LIVRABLES
+              </h6>
+              <p style="color: var(--text-dim)">
+                Rapport Word, diagramme de topologie réseau, captures d'écran de
+                configuration, email de soumission à l'enseignant.
+              </p>
+            </div>
+            <div
+              class="modal-footer"
+              style="border-top: 1px solid rgba(100, 255, 218, 0.1)"
+            >
+              <button
+                type="button"
+                class="btn-primary-custom"
+                data-bs-dismiss="modal"
+              >
+                Fermer
+              </button>
+            </div>
           </div>
         </div>
       </div>
-    </div>
 
-    <!-- ===== MODAL : EIGRP ===== -->
-    <div class="modal fade" id="modal-eigrp" tabindex="-1" aria-labelledby="modal-eigrp-label" aria-hidden="true">
-      <div class="modal-dialog modal-lg modal-dialog-centered">
-        <div class="modal-content" style="background:var(--card-bg); border:1px solid rgba(100,255,218,0.2); color:var(--text-light);">
-          <div class="modal-header" style="border-bottom:1px solid rgba(100,255,218,0.1);">
-            <h5 class="modal-title" id="modal-eigrp-label" style="font-family:var(--font-title); color:var(--accent);">
-              <i class="bi bi-router me-2"></i>Routage Dynamique EIGRP
-            </h5>
-            <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Fermer"></button>
-          </div>
-          <div class="modal-body">
-            <div class="mb-3">
-              <span class="badge me-1" style="background:rgba(100,255,218,0.1); color:var(--accent); border:1px solid var(--accent);">Réseaux</span>
-              <span class="badge" style="background:rgba(247,183,49,0.1); color:var(--accent2); border:1px solid var(--accent2);">Projet L3</span>
+      <!-- ===== MODAL : EIGRP ===== -->
+      <div
+        class="modal fade"
+        id="modal-eigrp"
+        tabindex="-1"
+        aria-labelledby="modal-eigrp-label"
+        aria-hidden="true"
+      >
+        <div class="modal-dialog modal-lg modal-dialog-centered">
+          <div
+            class="modal-content"
+            style="
+              background: var(--card-bg);
+              border: 1px solid rgba(100, 255, 218, 0.2);
+              color: var(--text-light);
+            "
+          >
+            <div
+              class="modal-header"
+              style="border-bottom: 1px solid rgba(100, 255, 218, 0.1)"
+            >
+              <h5
+                class="modal-title"
+                id="modal-eigrp-label"
+                style="font-family: var(--font-title); color: var(--accent)"
+              >
+                <i class="bi bi-router me-2"></i>Routage Dynamique EIGRP
+              </h5>
+              <button
+                type="button"
+                class="btn-close btn-close-white"
+                data-bs-dismiss="modal"
+                aria-label="Fermer"
+              ></button>
             </div>
-            <h6 style="color:var(--accent2); font-family:var(--font-title);">CONTEXTE</h6>
-            <p style="color:var(--text-dim);">Lab de routage dynamique réalisé dans le cadre du module Réseaux à l'Université UCAK.</p>
-            <h6 style="color:var(--accent2); font-family:var(--font-title);">TOPOLOGIE</h6>
-            <p style="color:var(--text-dim);">3 routeurs Cisco connectés en topologie triangle : R1, R2, R3 avec leurs réseaux LAN respectifs (192.168.x.0/24).</p>
-            <h6 style="color:var(--accent2); font-family:var(--font-title);">CONFIGURATION</h6>
-            <ul style="color:var(--text-dim);">
-              <li>Activation EIGRP AS 100 sur les 3 routeurs</li>
-              <li>Déclaration des réseaux avec wildcard masks</li>
-              <li>Désactivation de l'auto-summary</li>
-              <li>Vérification des tables de routage (show ip route)</li>
-              <li>Test de convergence par coupure de lien</li>
-            </ul>
-          </div>
-          <div class="modal-footer" style="border-top:1px solid rgba(100,255,218,0.1);">
-            <button type="button" class="btn-primary-custom" data-bs-dismiss="modal">Fermer</button>
+            <div class="modal-body">
+              <div class="mb-3">
+                <span
+                  class="badge me-1"
+                  style="
+                    background: rgba(100, 255, 218, 0.1);
+                    color: var(--accent);
+                    border: 1px solid var(--accent);
+                  "
+                  >Réseaux</span
+                >
+                <span
+                  class="badge"
+                  style="
+                    background: rgba(247, 183, 49, 0.1);
+                    color: var(--accent2);
+                    border: 1px solid var(--accent2);
+                  "
+                  >Projet L3</span
+                >
+              </div>
+              <h6 style="color: var(--accent2); font-family: var(--font-title)">
+                CONTEXTE
+              </h6>
+              <p style="color: var(--text-dim)">
+                Lab de routage dynamique réalisé dans le cadre du module Réseaux
+                à l'Université UCAK.
+              </p>
+              <h6 style="color: var(--accent2); font-family: var(--font-title)">
+                TOPOLOGIE
+              </h6>
+              <p style="color: var(--text-dim)">
+                3 routeurs Cisco connectés en topologie triangle : R1, R2, R3
+                avec leurs réseaux LAN respectifs (192.168.x.0/24).
+              </p>
+              <h6 style="color: var(--accent2); font-family: var(--font-title)">
+                CONFIGURATION
+              </h6>
+              <ul style="color: var(--text-dim)">
+                <li>Activation EIGRP AS 100 sur les 3 routeurs</li>
+                <li>Déclaration des réseaux avec wildcard masks</li>
+                <li>Désactivation de l'auto-summary</li>
+                <li>Vérification des tables de routage (show ip route)</li>
+                <li>Test de convergence par coupure de lien</li>
+              </ul>
+            </div>
+            <div
+              class="modal-footer"
+              style="border-top: 1px solid rgba(100, 255, 218, 0.1)"
+            >
+              <button
+                type="button"
+                class="btn-primary-custom"
+                data-bs-dismiss="modal"
+              >
+                Fermer
+              </button>
+            </div>
           </div>
         </div>
       </div>
-    </div>
 
-    <!-- ===== MODAL : PKI ===== -->
-    <div class="modal fade" id="modal-pki" tabindex="-1" aria-labelledby="modal-pki-label" aria-hidden="true">
-      <div class="modal-dialog modal-lg modal-dialog-centered">
-        <div class="modal-content" style="background:var(--card-bg); border:1px solid rgba(100,255,218,0.2); color:var(--text-light);">
-          <div class="modal-header" style="border-bottom:1px solid rgba(100,255,218,0.1);">
-            <h5 class="modal-title" id="modal-pki-label" style="font-family:var(--font-title); color:var(--accent);">
-              <i class="bi bi-key-fill me-2"></i>PKI / TLS avec OpenSSL
-            </h5>
-            <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Fermer"></button>
-          </div>
-          <div class="modal-body">
-            <div class="mb-3">
-              <span class="badge me-1" style="background:rgba(100,255,218,0.1); color:var(--accent); border:1px solid var(--accent);">Cryptographie</span>
-              <span class="badge" style="background:rgba(247,183,49,0.1); color:var(--accent2); border:1px solid var(--accent2);">Présentation Jury</span>
+      <!-- ===== MODAL : PKI ===== -->
+      <div
+        class="modal fade"
+        id="modal-pki"
+        tabindex="-1"
+        aria-labelledby="modal-pki-label"
+        aria-hidden="true"
+      >
+        <div class="modal-dialog modal-lg modal-dialog-centered">
+          <div
+            class="modal-content"
+            style="
+              background: var(--card-bg);
+              border: 1px solid rgba(100, 255, 218, 0.2);
+              color: var(--text-light);
+            "
+          >
+            <div
+              class="modal-header"
+              style="border-bottom: 1px solid rgba(100, 255, 218, 0.1)"
+            >
+              <h5
+                class="modal-title"
+                id="modal-pki-label"
+                style="font-family: var(--font-title); color: var(--accent)"
+              >
+                <i class="bi bi-key-fill me-2"></i>PKI / TLS avec OpenSSL
+              </h5>
+              <button
+                type="button"
+                class="btn-close btn-close-white"
+                data-bs-dismiss="modal"
+                aria-label="Fermer"
+              ></button>
             </div>
-            <h6 style="color:var(--accent2); font-family:var(--font-title);">CONTEXTE</h6>
-            <p style="color:var(--text-dim);">Présentation académique devant jury sur la cryptographie appliquée : PKI, TLS/SSL, RSA et certificats X.509.</p>
-            <h6 style="color:var(--accent2); font-family:var(--font-title);">CONTENU TECHNIQUE</h6>
-            <ul style="color:var(--text-dim);">
-              <li>Génération d'une CA racine (RSA 4096 bits)</li>
-              <li>Création et signature de certificats X.509</li>
-              <li>Configuration TLS 1.3 sur serveur Apache</li>
-              <li>Démonstration avec Wireshark du handshake TLS</li>
-              <li>Document Q&amp;A jury formaté en PDF via Python/ReportLab</li>
-            </ul>
-          </div>
-          <div class="modal-footer" style="border-top:1px solid rgba(100,255,218,0.1);">
-            <button type="button" class="btn-primary-custom" data-bs-dismiss="modal">Fermer</button>
+            <div class="modal-body">
+              <div class="mb-3">
+                <span
+                  class="badge me-1"
+                  style="
+                    background: rgba(100, 255, 218, 0.1);
+                    color: var(--accent);
+                    border: 1px solid var(--accent);
+                  "
+                  >Cryptographie</span
+                >
+                <span
+                  class="badge"
+                  style="
+                    background: rgba(247, 183, 49, 0.1);
+                    color: var(--accent2);
+                    border: 1px solid var(--accent2);
+                  "
+                  >Présentation Jury</span
+                >
+              </div>
+              <h6 style="color: var(--accent2); font-family: var(--font-title)">
+                CONTEXTE
+              </h6>
+              <p style="color: var(--text-dim)">
+                Présentation académique devant jury sur la cryptographie
+                appliquée : PKI, TLS/SSL, RSA et certificats X.509.
+              </p>
+              <h6 style="color: var(--accent2); font-family: var(--font-title)">
+                CONTENU TECHNIQUE
+              </h6>
+              <ul style="color: var(--text-dim)">
+                <li>Génération d'une CA racine (RSA 4096 bits)</li>
+                <li>Création et signature de certificats X.509</li>
+                <li>Configuration TLS 1.3 sur serveur Apache</li>
+                <li>Démonstration avec Wireshark du handshake TLS</li>
+                <li>
+                  Document Q&amp;A jury formaté en PDF via Python/ReportLab
+                </li>
+              </ul>
+            </div>
+            <div
+              class="modal-footer"
+              style="border-top: 1px solid rgba(100, 255, 218, 0.1)"
+            >
+              <button
+                type="button"
+                class="btn-primary-custom"
+                data-bs-dismiss="modal"
+              >
+                Fermer
+              </button>
+            </div>
           </div>
         </div>
       </div>
-    </div>
+    </main>
 
-  </main>
+    <!-- ===== FOOTER ===== -->
+    <footer>
+      <div class="container">
+        <p>
+          Conçu et développé par <span>Seydina Aliou Amar</span> · Université
+          UCAK · 2025
+        </p>
+      </div>
+    </footer>
 
-  <!-- ===== FOOTER ===== -->
-  <footer>
-    <div class="container">
-      <p>Conçu et développé par <span>Seydina Aliou Amar</span> · Université UCAK · 2025</p>
-    </div>
-  </footer>
+    <button id="back-to-top" aria-label="Retour en haut">
+      <i class="bi bi-arrow-up"></i>
+    </button>
 
-  <button id="back-to-top" aria-label="Retour en haut">
-    <i class="bi bi-arrow-up"></i>
-  </button>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="js/script.js"></script>
 
-  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
-  <script src="js/script.js"></script>
+    <!-- Script spécifique filtres avec message no-results -->
+    <script>
+      document.addEventListener("DOMContentLoaded", () => {
+        const filterBtns = document.querySelectorAll(".filter-btn");
+        const cards = document.querySelectorAll(".projet-card");
+        const noResults = document.getElementById("no-results");
 
-  <!-- Script spécifique filtres avec message no-results -->
-  <script>
-    document.addEventListener('DOMContentLoaded', () => {
-      const filterBtns = document.querySelectorAll('.filter-btn');
-      const cards = document.querySelectorAll('.projet-card');
-      const noResults = document.getElementById('no-results');
+        filterBtns.forEach((btn) => {
+          btn.addEventListener("click", () => {
+            filterBtns.forEach((b) => b.classList.remove("active"));
+            btn.classList.add("active");
+            const cat = btn.dataset.filter;
+            let visible = 0;
 
-      filterBtns.forEach(btn => {
-        btn.addEventListener('click', () => {
-          filterBtns.forEach(b => b.classList.remove('active'));
-          btn.classList.add('active');
-          const cat = btn.dataset.filter;
-          let visible = 0;
+            cards.forEach((card) => {
+              const match = cat === "all" || card.dataset.category === cat;
+              if (match) {
+                card.style.display = "flex";
+                card.style.opacity = "0";
+                card.style.transform = "translateY(20px)";
+                setTimeout(() => {
+                  card.style.transition =
+                    "opacity .4s ease, transform .4s ease";
+                  card.style.opacity = "1";
+                  card.style.transform = "translateY(0)";
+                }, 50);
+                visible++;
+              } else {
+                card.style.display = "none";
+              }
+            });
 
-          cards.forEach(card => {
-            const match = cat === 'all' || card.dataset.category === cat;
-            if (match) {
-              card.style.display = 'flex';
-              card.style.opacity = '0';
-              card.style.transform = 'translateY(20px)';
-              setTimeout(() => {
-                card.style.transition = 'opacity .4s ease, transform .4s ease';
-                card.style.opacity = '1';
-                card.style.transform = 'translateY(0)';
-              }, 50);
-              visible++;
-            } else {
-              card.style.display = 'none';
-            }
+            noResults.style.display = visible === 0 ? "block" : "none";
           });
-
-          noResults.style.display = visible === 0 ? 'block' : 'none';
         });
       });
-    });
-  </script>
-</body>
+    </script>
+  </body>
 </html>

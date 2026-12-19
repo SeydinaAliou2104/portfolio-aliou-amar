@@ -1,281 +1,519 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="fr">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>À propos | Seydina Aliou Amar — Portfolio</title>
-  <meta name="description" content="Biographie, parcours académique et compétences de Seydina Aliou Amar.">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>À propos | Aliou Amar — Portfolio</title>
+    <meta
+      name="description"
+      content="Biographie, parcours académique et compétences de Seydina Aliou Amar."
+    />
 
-  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
-  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
-  <link href="https://fonts.googleapis.com/css2?family=Space+Mono:ital,wght@0,400;0,700;1,400&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="css/style.css">
-</head>
-<body>
-
-  <!-- ===== NAVBAR ===== -->
-  <nav class="navbar navbar-expand-lg fixed-top">
-    <div class="container">
-      <a class="navbar-brand" href="index.html">SAA<span>.</span></a>
-      <div class="d-flex align-items-center gap-2 order-lg-last">
-        <button class="theme-toggle" id="theme-toggle" aria-label="Changer le thème">
-          <i class="bi bi-sun-fill"></i>
-        </button>
-        <button class="navbar-toggler ms-2" type="button"
-          data-bs-toggle="collapse" data-bs-target="#navMenu"
-          aria-controls="navMenu" aria-expanded="false" aria-label="Menu">
-          <span class="navbar-toggler-icon"></span>
-        </button>
-      </div>
-      <div class="collapse navbar-collapse" id="navMenu">
-        <ul class="navbar-nav ms-auto align-items-lg-center">
-          <li class="nav-item"><a class="nav-link" href="index.html">Accueil</a></li>
-          <li class="nav-item"><a class="nav-link active" href="about.html">À propos</a></li>
-          <li class="nav-item"><a class="nav-link" href="projects.html">Projets</a></li>
-          <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
-          <li class="nav-item"><a class="nav-link cv-nav-link" href="cv.pdf" download><i class="bi bi-file-earmark-pdf me-1"></i>CV PDF</a></li>
-        </ul>
-      </div>
-    </div>
-  </nav>
-
-  <!-- ===== PAGE HEADER ===== -->
-  <section style="padding: 8rem 0 4rem; background: var(--surface);">
-    <div class="container">
-      <div class="fade-in-up">
-        <p class="hero-greeting">Mon histoire</p>
-        <h1 class="hero-name" style="font-size:clamp(2rem, 5vw, 3.5rem);">À <span class="accent-text">propos</span></h1>
-        <p class="dim-text">Qui suis-je, mon parcours et ce qui me motive.</p>
-      </div>
-    </div>
-  </section>
-
-  <main>
-
-    <!-- ===== BIOGRAPHIE ===== -->
-    <section class="section-padding">
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Space+Mono:ital,wght@0,400;0,700;1,400&family=Nunito:wght@400;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <!-- ===== NAVBAR ===== -->
+    <nav class="navbar navbar-expand-lg fixed-top">
       <div class="container">
-        <div class="row align-items-center g-5">
+        <a class="navbar-brand" href="index.html">SAA<span>.</span></a>
+        <div class="d-flex align-items-center gap-2 order-lg-last">
+          <button
+            class="theme-toggle"
+            id="theme-toggle"
+            aria-label="Changer le thème"
+          >
+            <i class="bi bi-sun-fill"></i>
+          </button>
+          <button
+            class="navbar-toggler ms-2"
+            type="button"
+            data-bs-toggle="collapse"
+            data-bs-target="#navMenu"
+            aria-controls="navMenu"
+            aria-expanded="false"
+            aria-label="Menu"
+          >
+            <span class="navbar-toggler-icon"></span>
+          </button>
+        </div>
+        <div class="collapse navbar-collapse" id="navMenu">
+          <ul class="navbar-nav ms-auto align-items-lg-center">
+            <li class="nav-item">
+              <a class="nav-link" href="index.html">Accueil</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link active" href="about.html">À propos</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="projects.html">Projets</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="contact.html">Contact</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link cv-nav-link" href="cv.pdf" download
+                ><i class="bi bi-file-earmark-pdf me-1"></i>CV PDF</a
+              >
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
 
-          <!-- Photo / Badge -->
-          <div class="col-lg-4 d-flex justify-content-center fade-in-left">
-            <div style="position:relative; text-align:center;">
-              <div class="hero-photo-frame" style="width:240px; height:240px; animation:none;">
-                <div class="hero-photo-inner">
-                  <img src="images/aliou.jpeg" alt="Photo de Seydina Aliou Amar">
+    <!-- ===== PAGE HEADER ===== -->
+    <section style="padding: 8rem 0 4rem; background: var(--surface)">
+      <div class="container">
+        <div class="fade-in-up">
+          <p class="hero-greeting">Mon histoire</p>
+          <h1 class="hero-name" style="font-size: clamp(2rem, 5vw, 3.5rem)">
+            À <span class="accent-text">propos</span>
+          </h1>
+          <p class="dim-text">Qui suis-je, mon parcours et ce qui me motive.</p>
+        </div>
+      </div>
+    </section>
+
+    <main>
+      <!-- ===== BIOGRAPHIE ===== -->
+      <section class="section-padding">
+        <div class="container">
+          <div class="row align-items-center g-5">
+            <!-- Photo / Badge -->
+            <div class="col-lg-4 d-flex justify-content-center fade-in-left">
+              <div style="position: relative; text-align: center">
+                <div
+                  class="hero-photo-frame"
+                  style="width: 240px; height: 240px; animation: none"
+                >
+                  <div class="hero-photo-inner">
+                    <img
+                      src="images/aliou.jpeg"
+                      alt="Photo de Seydina Aliou Amar"
+                    />
+                  </div>
+                </div>
+                <!-- Badges flottants -->
+                <div class="mt-3 d-flex flex-wrap justify-content-center gap-2">
+                  <span
+                    class="badge"
+                    style="
+                      background: var(--accent);
+                      color: var(--primary);
+                      font-family: var(--font-title);
+                      padding: 0.5rem 0.8rem;
+                    "
+                    >Licence ASR</span
+                  >
+                  <span
+                    class="badge"
+                    style="
+                      background: var(--card-bg);
+                      color: var(--accent);
+                      border: 1px solid var(--accent);
+                      font-family: var(--font-title);
+                      padding: 0.5rem 0.8rem;
+                    "
+                    >UCAK</span
+                  >
+                  <span
+                    class="badge"
+                    style="
+                      background: var(--accent2);
+                      color: var(--primary);
+                      font-family: var(--font-title);
+                      padding: 0.5rem 0.8rem;
+                    "
+                    >Touba</span
+                  >
                 </div>
               </div>
-              <!-- Badges flottants -->
-              <div class="mt-3 d-flex flex-wrap justify-content-center gap-2">
-                <span class="badge" style="background:var(--accent); color:var(--primary); font-family:var(--font-title); padding:.5rem .8rem;">Licence ASR</span>
-                <span class="badge" style="background:var(--card-bg); color:var(--accent); border:1px solid var(--accent); font-family:var(--font-title); padding:.5rem .8rem;">UCAK</span>
-                <span class="badge" style="background:var(--accent2); color:var(--primary); font-family:var(--font-title); padding:.5rem .8rem;">Touba</span>
+            </div>
+
+            <!-- Texte biographie -->
+            <div class="col-lg-8 fade-in-up">
+              <h2 class="section-title">Seydina Aliou Amar</h2>
+              <p
+                style="
+                  color: var(--text-dim);
+                  line-height: 1.9;
+                  margin-bottom: 1.5rem;
+                "
+              >
+                Diplômé en Administration et Sécurité des Réseaux (ASR) à
+                l’Université Cheikh Ahmadoul Khadim de Touba. Je m’intéresse
+                particulièrement à la cybersécurité, aux infrastructures réseau,
+                à l’administration des systèmes et aux solutions cloud. J’aime
+                concevoir, configurer et sécuriser des environnements
+                informatiques à travers des projets pratiques.
+              </p>
+
+              <div class="d-flex flex-wrap gap-3 mt-4">
+                <a href="contact.html" class="btn-primary-custom"
+                  >Me contacter</a
+                >
+                <a href="cv.pdf" class="btn-secondary-custom" download
+                  ><i class="bi bi-download me-1"></i>Télécharger mon CV
+                  (PDF)</a
+                >
               </div>
             </div>
           </div>
+        </div>
+      </section>
 
-          <!-- Texte biographie -->
-          <div class="col-lg-8 fade-in-up">
-            <h2 class="section-title">Seydina Aliou Amar</h2>
-            <p style="color:var(--text-dim); line-height:1.9; margin-bottom:1.5rem;">
-              Diplômé en Administration et Sécurité des Réseaux (ASR) à l’Université Cheikh Ahmadoul Khadim de Touba. Je m’intéresse particulièrement à la cybersécurité, aux infrastructures réseau, à l’administration des systèmes et aux solutions cloud. J’aime concevoir, configurer et sécuriser des environnements informatiques à travers des projets pratiques.
+      <!-- ===== PARCOURS ===== -->
+      <section class="section-padding section-alt">
+        <div class="container">
+          <div class="row g-5">
+            <!-- Formation -->
+            <div class="col-lg-6 fade-in-up">
+              <h2 class="section-title">Formation</h2>
+              <div class="timeline">
+                <div class="timeline-item">
+                  <p class="timeline-date">2025–2026 — Diplôme obtenu</p>
+                  <h4 class="timeline-title">
+                    Licence — Administration et Sécurité des Réseaux (ASR)
+                  </h4>
+                  <p class="timeline-place">
+                    <i class="bi bi-building me-1"></i>Université Cheikh
+                    Ahmadoul Khadim — Touba, Sénégal
+                  </p>
+                  <p class="timeline-desc">
+                    Réseaux informatiques (TCP/IP, VLAN, routage, switching),
+                    sécurité des systèmes et cryptographie, administration
+                    Linux/Windows Server, virtualisation (VMware, VirtualBox),
+                    développement web et bases de données.
+                  </p>
+                </div>
+                <div class="timeline-item">
+                  <p class="timeline-date">2023 — 2025</p>
+                  <h4 class="timeline-title">
+                    L1 &amp; L2 — Tronc Commun Informatique et
+                    Télécommunications
+                  </h4>
+                  <p class="timeline-place">
+                    <i class="bi bi-building me-1"></i>Université Cheikh
+                    Ahmadoul Khadim — Touba, Sénégal
+                  </p>
+                  <p class="timeline-desc">
+                    Algorithmique et programmation (C, Python), architecture des
+                    ordinateurs et systèmes d'exploitation, mathématiques pour
+                    l'informatique (algèbre, analyse, probabilités), réseaux et
+                    télécommunications (introduction), électronique numérique et
+                    analogique, bases de données et développement web.
+                  </p>
+                </div>
+                <div class="timeline-item">
+                  <p class="timeline-date">2022</p>
+                  <h4 class="timeline-title">
+                    Baccalauréat Série S2 (Sciences expérimentales)
+                  </h4>
+                  <p class="timeline-place">
+                    <i class="bi bi-mortarboard me-1"></i>Lycée Mixte Maurice
+                    Delafoss — Dakar, Sénégal
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            <!-- Certifications -->
+            <div class="col-lg-6 fade-in-up">
+              <h2 class="section-title">Certifications</h2>
+              <div class="timeline">
+                <div class="timeline-item">
+                  <p class="timeline-date">[2025]</p>
+                  <h4 class="timeline-title">
+                    Cisco CCNA — Introduction to Networks (NetAcad)
+                  </h4>
+                  <p class="timeline-desc">
+                    Notions fondamentales en réseau, routage et switching.
+                  </p>
+                </div>
+                <div class="timeline-item">
+                  <p class="timeline-date">[2025]</p>
+                  <h4 class="timeline-title">
+                    NDG Linux Essentials — Cisco NetAcad
+                  </h4>
+                  <p class="timeline-desc">
+                    Administration système Linux de base.
+                  </p>
+                </div>
+                <div class="timeline-item">
+                  <p class="timeline-date">[2025]</p>
+                  <h4 class="timeline-title">
+                    CCNA: Enterprise Networking, Security &amp; Automation
+                  </h4>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===== COMPÉTENCES ===== -->
+      <section class="section-padding">
+        <div class="container">
+          <h2 class="section-title fade-in-up">Compétences techniques</h2>
+          <div class="row g-4">
+            <div class="col-lg-6 fade-in-up">
+              <div class="skill-category-card h-100">
+                <h3 class="h5">Développement & automatisation</h3>
+                <p>
+                  Python, Bash, PowerShell (automatisation Active Directory),
+                  API REST, MySQL.
+                </p>
+                <h3 class="h5 mt-4">Réseaux & IoT</h3>
+                <p>
+                  Cisco IOS, OSPF, BGP, VLAN, VPN Site-à-Site, pfSense,
+                  iptables, SDN, OpenFlow, Mininet, Ryu et réseaux IoT.
+                </p>
+                <h3 class="h5 mt-4">Systèmes & virtualisation</h3>
+                <p>
+                  Linux (Debian, Ubuntu, CentOS, LVM, RAID), Windows Server (AD
+                  DS, DNS, DHCP, GPO), Proxmox.
+                </p>
+              </div>
+            </div>
+            <div class="col-lg-6 fade-in-up">
+              <div class="skill-category-card h-100">
+                <h3 class="h5">Sécurité</h3>
+                <p>
+                  Analyse de vulnérabilités avec Wireshark, Nmap et Metasploit ;
+                  politiques de sécurité des systèmes d’information (PSSI).
+                </p>
+                <h3 class="h5 mt-4">Projets et technologies complémentaires</h3>
+                <p>
+                  Portail captif, segmentation VLAN, QoS, Pomerium, Keycloak,
+                  MFA TOTP, Wazuh, FreeRADIUS, OpenLDAP, PKI et TLS avec
+                  OpenSSL.
+                </p>
+                <h3 class="h5 mt-4">Bureautique</h3>
+                <p>Microsoft Word, Excel et PowerPoint.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===== PROJETS ACADÉMIQUES ===== -->
+      <section class="section-padding section-alt">
+        <div class="container">
+          <h2 class="section-title fade-in-up">Projets académiques</h2>
+          <div class="timeline">
+            <div class="timeline-item fade-in-up">
+              <p class="timeline-date">2024</p>
+              <h4 class="timeline-title">
+                Mise en place d'un réseau d'entreprise sécurisé
+              </h4>
+              <p class="timeline-desc">
+                Conception et déploiement d'un réseau avec VLANs, routage
+                inter-VLAN et pare-feu.
+              </p>
+              <p class="timeline-desc">
+                Configuration d'un VPN site-à-site avec pfSense.
+              </p>
+            </div>
+            <div class="timeline-item fade-in-up">
+              <p class="timeline-date">2026</p>
+              <h4 class="timeline-title">
+                Architecture ZTNA — CHN Matlaboul Fawzaini
+              </h4>
+              <p class="timeline-desc">
+                Laboratoire de contrôle d’accès distant avec Pomerium, Keycloak,
+                MFA TOTP et supervision des journaux avec Wazuh.
+              </p>
+            </div>
+            <div class="timeline-item fade-in-up">
+              <p class="timeline-date">2026</p>
+              <h4 class="timeline-title">Portail captif intégré — UCAK</h4>
+              <p class="timeline-desc">
+                Conception d’un portail captif avec authentification par
+                tickets, segmentation réseau et gestion de la qualité de service
+                (QoS).
+              </p>
+            </div>
+            <div class="timeline-item fade-in-up">
+              <p class="timeline-date">2023</p>
+              <h4 class="timeline-title">
+                Audit de sécurité d'un système d'information (simulé)
+              </h4>
+              <p class="timeline-desc">
+                Identification des vulnérabilités avec Nmap et Nessus.
+              </p>
+              <p class="timeline-desc">
+                Rédaction d'un rapport de recommandations de sécurité.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===== CENTRES D'INTÉRÊT ===== -->
+      <section class="section-padding section-alt">
+        <div class="container">
+          <h2 class="section-title fade-in-up">Centres d'intérêt</h2>
+          <div class="skill-category-card fade-in-up">
+            <p style="margin: 0">
+              Cybersécurité &nbsp; | &nbsp; Sport &nbsp; | &nbsp; Travail en
+              équipe
             </p>
-
-            <div class="d-flex flex-wrap gap-3 mt-4">
-              <a href="contact.html" class="btn-primary-custom">Me contacter</a>
-              <a href="cv.pdf" class="btn-secondary-custom" download><i class="bi bi-download me-1"></i>Télécharger mon CV (PDF)</a>
-            </div>
-          </div>
-
-        </div>
-      </div>
-    </section>
-
-    <!-- ===== PARCOURS ===== -->
-    <section class="section-padding section-alt">
-      <div class="container">
-        <div class="row g-5">
-
-          <!-- Formation -->
-          <div class="col-lg-6 fade-in-up">
-            <h2 class="section-title">Formation</h2>
-            <div class="timeline">
-              <div class="timeline-item">
-                <p class="timeline-date">2025–2026 — Diplôme obtenu</p>
-                <h4 class="timeline-title">Licence — Administration et Sécurité des Réseaux (ASR)</h4>
-                <p class="timeline-place"><i class="bi bi-building me-1"></i>Université Cheikh Ahmadoul Khadim — Touba, Sénégal</p>
-                <p class="timeline-desc">Réseaux informatiques (TCP/IP, VLAN, routage, switching), sécurité des systèmes et cryptographie, administration Linux/Windows Server, virtualisation (VMware, VirtualBox), développement web et bases de données.</p>
-              </div>
-              <div class="timeline-item">
-                <p class="timeline-date">2023 — 2025</p>
-                <h4 class="timeline-title">L1 &amp; L2 — Tronc Commun Informatique et Télécommunications</h4>
-                <p class="timeline-place"><i class="bi bi-building me-1"></i>Université Cheikh Ahmadoul Khadim — Touba, Sénégal</p>
-                <p class="timeline-desc">Algorithmique et programmation (C, Python), architecture des ordinateurs et systèmes d'exploitation, mathématiques pour l'informatique (algèbre, analyse, probabilités), réseaux et télécommunications (introduction), électronique numérique et analogique, bases de données et développement web.</p>
-              </div>
-              <div class="timeline-item">
-                <p class="timeline-date">2022</p>
-                <h4 class="timeline-title">Baccalauréat Série S2 (Sciences expérimentales)</h4>
-                <p class="timeline-place"><i class="bi bi-mortarboard me-1"></i>Lycée Mixte Maurice Delafoss — Dakar, Sénégal</p>
-              </div>
-            </div>
-          </div>
-
-          <!-- Certifications -->
-          <div class="col-lg-6 fade-in-up">
-            <h2 class="section-title">Certifications</h2>
-            <div class="timeline">
-              <div class="timeline-item">
-                <p class="timeline-date">[2025]</p>
-                <h4 class="timeline-title">Cisco CCNA — Introduction to Networks (NetAcad)</h4>
-                <p class="timeline-desc">Notions fondamentales en réseau, routage et switching.</p>
-              </div>
-              <div class="timeline-item">
-                <p class="timeline-date">[2025]</p>
-                <h4 class="timeline-title">NDG Linux Essentials — Cisco NetAcad</h4>
-                <p class="timeline-desc">Administration système Linux de base.</p>
-              </div>
-              <div class="timeline-item">
-                <p class="timeline-date">[2025]</p>
-                <h4 class="timeline-title">CCNA: Enterprise Networking, Security &amp; Automation</h4>
-              </div>
-            </div>
-          </div>
-
-        </div>
-      </div>
-    </section>
-
-    <!-- ===== COMPÉTENCES ===== -->
-    <section class="section-padding">
-      <div class="container">
-        <h2 class="section-title fade-in-up">Compétences techniques</h2>
-        <div class="row g-4">
-          <div class="col-lg-6 fade-in-up"><div class="skill-category-card h-100">
-            <h3 class="h5">Développement & automatisation</h3>
-            <p>Python, Bash, PowerShell (automatisation Active Directory), API REST, MySQL.</p>
-            <h3 class="h5 mt-4">Réseaux & IoT</h3>
-            <p>Cisco IOS, OSPF, BGP, VLAN, VPN Site-à-Site, pfSense, iptables, SDN, OpenFlow, Mininet, Ryu et réseaux IoT.</p>
-            <h3 class="h5 mt-4">Systèmes & virtualisation</h3>
-            <p>Linux (Debian, Ubuntu, CentOS, LVM, RAID), Windows Server (AD DS, DNS, DHCP, GPO), Proxmox.</p>
-          </div></div>
-          <div class="col-lg-6 fade-in-up"><div class="skill-category-card h-100">
-            <h3 class="h5">Sécurité</h3>
-            <p>Analyse de vulnérabilités avec Wireshark, Nmap et Metasploit ; politiques de sécurité des systèmes d’information (PSSI).</p>
-            <h3 class="h5 mt-4">Projets et technologies complémentaires</h3>
-            <p>Portail captif, segmentation VLAN, QoS, Pomerium, Keycloak, MFA TOTP, Wazuh, FreeRADIUS, OpenLDAP, PKI et TLS avec OpenSSL.</p>
-            <h3 class="h5 mt-4">Bureautique</h3>
-            <p>Microsoft Word, Excel et PowerPoint.</p>
-          </div></div>
-        </div>
-      </div>
-    </section>
-
-    <!-- ===== PROJETS ACADÉMIQUES ===== -->
-    <section class="section-padding section-alt">
-      <div class="container">
-        <h2 class="section-title fade-in-up">Projets académiques</h2>
-        <div class="timeline">
-          <div class="timeline-item fade-in-up">
-            <p class="timeline-date">2024</p>
-            <h4 class="timeline-title">Mise en place d'un réseau d'entreprise sécurisé</h4>
-            <p class="timeline-desc">Conception et déploiement d'un réseau avec VLANs, routage inter-VLAN et pare-feu.</p>
-            <p class="timeline-desc">Configuration d'un VPN site-à-site avec pfSense.</p>
-          </div>
-          <div class="timeline-item fade-in-up">
-            <p class="timeline-date">2026</p>
-            <h4 class="timeline-title">Architecture ZTNA — CHN Matlaboul Fawzaini</h4>
-            <p class="timeline-desc">Laboratoire de contrôle d’accès distant avec Pomerium, Keycloak, MFA TOTP et supervision des journaux avec Wazuh.</p>
-          </div>
-          <div class="timeline-item fade-in-up">
-            <p class="timeline-date">2026</p>
-            <h4 class="timeline-title">Portail captif intégré — UCAK</h4>
-            <p class="timeline-desc">Conception d’un portail captif avec authentification par tickets, segmentation réseau et gestion de la qualité de service (QoS).</p>
-          </div>
-          <div class="timeline-item fade-in-up">
-            <p class="timeline-date">2023</p>
-            <h4 class="timeline-title">Audit de sécurité d'un système d'information (simulé)</h4>
-            <p class="timeline-desc">Identification des vulnérabilités avec Nmap et Nessus.</p>
-            <p class="timeline-desc">Rédaction d'un rapport de recommandations de sécurité.</p>
           </div>
         </div>
-      </div>
-    </section>
+      </section>
 
-    <!-- ===== CENTRES D'INTÉRÊT ===== -->
-    <section class="section-padding section-alt">
-      <div class="container">
-        <h2 class="section-title fade-in-up">Centres d'intérêt</h2>
-        <div class="skill-category-card fade-in-up">
-          <p style="margin:0;">Cybersécurité &nbsp; | &nbsp; Sport &nbsp; | &nbsp; Travail en équipe</p>
-        </div>
-      </div>
-    </section>
-
-    <!-- ===== LANGUES ===== -->
-    <section class="section-padding">
-      <div class="container">
-        <h2 class="section-title fade-in-up">Langues</h2>
-        <div class="row g-4">
-          <div class="col-md-4 fade-in-up">
-            <div class="skill-category-card text-center">
-              <i class="bi bi-flag-fill" style="font-size:1.5rem; color:#0055a4; margin-bottom:.5rem; display:block;"></i>
-              <h5 style="color:#e6f1ff; margin-bottom:.3rem;">Français</h5>
-              <span class="badge" style="background:var(--accent); color:var(--primary);">Courant (langue d'enseignement)</span>
+      <!-- ===== LANGUES ===== -->
+      <section class="section-padding">
+        <div class="container">
+          <h2 class="section-title fade-in-up">Langues</h2>
+          <div class="row g-4">
+            <div class="col-md-4 fade-in-up">
+              <div class="skill-category-card text-center">
+                <i
+                  class="bi bi-flag-fill"
+                  style="
+                    font-size: 1.5rem;
+                    color: #0055a4;
+                    margin-bottom: 0.5rem;
+                    display: block;
+                  "
+                ></i>
+                <h5 style="color: #e6f1ff; margin-bottom: 0.3rem">Français</h5>
+                <span
+                  class="badge"
+                  style="background: var(--accent); color: var(--primary)"
+                  >Courant (langue d'enseignement)</span
+                >
+              </div>
             </div>
-          </div>
-          <div class="col-md-4 fade-in-up">
-            <div class="skill-category-card text-center">
-              <i class="bi bi-flag-fill" style="font-size:1.5rem; color:#cf0921; margin-bottom:.5rem; display:block;"></i>
-              <h5 style="color:#e6f1ff; margin-bottom:.3rem;">Wolof</h5>
-              <span class="badge" style="background:var(--accent2); color:var(--primary);">Langue maternelle</span>
+            <div class="col-md-4 fade-in-up">
+              <div class="skill-category-card text-center">
+                <i
+                  class="bi bi-flag-fill"
+                  style="
+                    font-size: 1.5rem;
+                    color: #cf0921;
+                    margin-bottom: 0.5rem;
+                    display: block;
+                  "
+                ></i>
+                <h5 style="color: #e6f1ff; margin-bottom: 0.3rem">Wolof</h5>
+                <span
+                  class="badge"
+                  style="background: var(--accent2); color: var(--primary)"
+                  >Langue maternelle</span
+                >
+              </div>
             </div>
-          </div>
-          <div class="col-md-4 fade-in-up">
-            <div class="skill-category-card text-center">
-              <i class="bi bi-flag-fill" style="font-size:1.5rem; color:#c8102e; margin-bottom:.5rem; display:block;"></i>
-              <h5 style="color:#e6f1ff; margin-bottom:.3rem;">Anglais</h5>
-              <span class="badge" style="background:rgba(100,255,218,0.15); color:var(--accent); border:1px solid var(--accent);">Intermédiaire (B1 — lecture technique)</span>
+            <div class="col-md-4 fade-in-up">
+              <div class="skill-category-card text-center">
+                <i
+                  class="bi bi-flag-fill"
+                  style="
+                    font-size: 1.5rem;
+                    color: #c8102e;
+                    margin-bottom: 0.5rem;
+                    display: block;
+                  "
+                ></i>
+                <h5 style="color: #e6f1ff; margin-bottom: 0.3rem">Anglais</h5>
+                <span
+                  class="badge"
+                  style="
+                    background: rgba(100, 255, 218, 0.15);
+                    color: var(--accent);
+                    border: 1px solid var(--accent);
+                  "
+                  >Intermédiaire (B1 — lecture technique)</span
+                >
+              </div>
             </div>
           </div>
         </div>
-      </div>
-    </section>
+      </section>
 
-  
-    <!-- ===== EXPÉRIENCE & CERTIFICATIONS ===== -->
-    <section class="section-padding" style="background:var(--surface);">
+      <!-- ===== EXPÉRIENCE & CERTIFICATIONS ===== -->
+      <section class="section-padding" style="background: var(--surface)">
+        <div class="container">
+          <h2 class="section-title fade-in-up">Expérience professionnelle</h2>
+          <div class="skill-category-card fade-in-up">
+            <p class="mb-1">
+              <strong
+                >Stagiaire en informatique — École Polytechnique de Thiès
+                (EPT)</strong
+              >
+            </p>
+            <p class="dim-text mb-2">
+              Centre de Ressources Informatiques | 17 août – 30 septembre 2026
+            </p>
+            <p class="mb-0">
+              Participation aux activités informatiques du service et mise en
+              pratique des connaissances en administration des systèmes et
+              réseaux.
+            </p>
+          </div>
+          <h2 class="section-title fade-in-up mt-5">Certifications</h2>
+          <div class="row g-3">
+            <div class="col-md-4">
+              <div class="skill-category-card h-100">
+                <strong>Cisco DevNet SDN</strong>
+                <p class="dim-text mb-0">
+                  Associé DevNet – Software Defined Networking (ESP), 2026.
+                </p>
+              </div>
+            </div>
+            <div class="col-md-4">
+              <div class="skill-category-card h-100">
+                <strong>CCNA Enterprise Networking</strong>
+                <p class="dim-text mb-0">
+                  Security & Automation – Cisco NetAcad, 2025.
+                </p>
+              </div>
+            </div>
+            <div class="col-md-4">
+              <div class="skill-category-card h-100">
+                <strong>CCNA Introduction to Networks</strong>
+                <p class="dim-text mb-0">Cisco NetAcad, 2025.</p>
+              </div>
+            </div>
+          </div>
+          <div class="text-center mt-4">
+            <a href="cv.pdf" class="btn-primary-custom" download
+              ><i class="bi bi-download me-2"></i>Télécharger mon CV officiel
+              (PDF)</a
+            >
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- ===== FOOTER ===== -->
+    <footer>
       <div class="container">
-        <h2 class="section-title fade-in-up">Expérience professionnelle</h2>
-        <div class="skill-category-card fade-in-up">
-          <p class="mb-1"><strong>Stagiaire en informatique — École Polytechnique de Thiès (EPT)</strong></p>
-          <p class="dim-text mb-2">Centre de Ressources Informatiques | 17 août – 30 septembre 2026</p>
-          <p class="mb-0">Participation aux activités informatiques du service et mise en pratique des connaissances en administration des systèmes et réseaux.</p>
-        </div>
-        <h2 class="section-title fade-in-up mt-5">Certifications</h2>
-        <div class="row g-3">
-          <div class="col-md-4"><div class="skill-category-card h-100"><strong>Cisco DevNet SDN</strong><p class="dim-text mb-0">Associé DevNet – Software Defined Networking (ESP), 2026.</p></div></div>
-          <div class="col-md-4"><div class="skill-category-card h-100"><strong>CCNA Enterprise Networking</strong><p class="dim-text mb-0">Security & Automation – Cisco NetAcad, 2025.</p></div></div>
-          <div class="col-md-4"><div class="skill-category-card h-100"><strong>CCNA Introduction to Networks</strong><p class="dim-text mb-0">Cisco NetAcad, 2025.</p></div></div>
-        </div>
-        <div class="text-center mt-4"><a href="cv.pdf" class="btn-primary-custom" download><i class="bi bi-download me-2"></i>Télécharger mon CV officiel (PDF)</a></div>
+        <p>
+          Conçu et développé par <span>Seydina Aliou Amar</span> · Université
+          UCAK · 2025
+        </p>
       </div>
-    </section>
+    </footer>
 
-  </main>
+    <!-- Bouton retour en haut -->
+    <button id="back-to-top" aria-label="Retour en haut">
+      <i class="bi bi-arrow-up"></i>
+    </button>
 
-  <!-- ===== FOOTER ===== -->
-  <footer>
-    <div class="container">
-      <p>Conçu et développé par <span>Seydina Aliou Amar</span> · Université UCAK · 2025</p>
-    </div>
-  </footer>
-
-  <!-- Bouton retour en haut -->
-  <button id="back-to-top" aria-label="Retour en haut">
-    <i class="bi bi-arrow-up"></i>
-  </button>
-
-  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
-  <script src="js/script.js"></script>
-</body>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="js/script.js"></script>
+  </body>
 </html>
